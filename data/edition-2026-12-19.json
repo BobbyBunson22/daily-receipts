@@ -1,0 +1,5060 @@
+{
+  "edition": {
+    "issue": 65,
+    "date": "Saturday, 19 December 2026",
+    "compiled": "06:02 GMT, 19 Dec 2026"
+  },
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "subs": [
+        "Americas",
+        "Middle East",
+        "Asia-Pacific",
+        "Africa",
+        "Europe"
+      ]
+    },
+    {
+      "id": "uk",
+      "name": "UK",
+      "subs": [
+        "Security",
+        "Justice",
+        "Transport",
+        "Housing"
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "Politics",
+      "subs": [
+        "Parties",
+        "Elections",
+        "Policy"
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "subs": [
+        "Economy",
+        "Markets",
+        "Trade",
+        "Companies"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "subs": [
+        "Biology",
+        "Space",
+        "Physics"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "subs": [
+        "Public health",
+        "Research",
+        "Services"
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "subs": [
+        "Policy",
+        "Energy",
+        "Nature"
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Technology",
+      "subs": [
+        "AI",
+        "Security",
+        "Devices"
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "Culture",
+      "subs": [
+        "Music",
+        "Heritage",
+        "Film & TV",
+        "Books"
+      ]
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "subs": [
+        "Football",
+        "Motor racing",
+        "Cricket",
+        "Tennis",
+        "Rugby"
+      ]
+    }
+  ],
+  "outlets": {
+    "aj": {
+      "name": "Al Jazeera",
+      "country": "Qatar"
+    },
+    "euronews": {
+      "name": "Euronews",
+      "country": "EU"
+    },
+    "abc": {
+      "name": "ABC News",
+      "country": "Australia"
+    },
+    "cbs": {
+      "name": "CBS News",
+      "country": "US"
+    },
+    "itv": {
+      "name": "ITV News",
+      "country": "UK"
+    },
+    "lbc": {
+      "name": "LBC",
+      "country": "UK"
+    },
+    "sciencedaily": {
+      "name": "ScienceDaily",
+      "country": "US"
+    },
+    "carbonbrief": {
+      "name": "Carbon Brief",
+      "country": "UK"
+    },
+    "techcrunch": {
+      "name": "TechCrunch",
+      "country": "US"
+    },
+    "skysports": {
+      "name": "Sky Sports",
+      "country": "UK"
+    }
+  },
+  "stories": [
+    {
+      "id": "w-un-caretaker",
+      "sec": "world",
+      "sub": "Americas",
+      "head": "UN set to get a caretaker leader after 11 failed votes",
+      "say": "The United Nations is heading for a caretaker leader. The Security Council has voted eleven times without agreeing who should replace António Guterres, whose term ends on 31 December.",
+      "stand": "The Security Council has not agreed on a successor to António Guterres, whose term ends on 31 December.",
+      "body": [
+        "The UN Security Council plans to name a caretaker to run the organisation, diplomats say. It has failed in 11 votes since July to agree on a new secretary-general.",
+        "Panama's ambassador, Eloy Alfaro de Alba, said the 15 members would consult their governments over the weekend and meet on Monday. The caretaker would serve two months at first, and the 193-member General Assembly has the final say.",
+        "Unnamed diplomats say Catherine Pollard, a senior UN official from Guyana, has been put forward. None of the seven candidates had the backing of all five permanent members."
+      ],
+      "spoken": [
+        "The UN Security Council plans to name a caretaker to run the organisation, diplomats say. It has failed in 11 votes since July to agree on a new secretary-general.",
+        "Eloy Alfaro de Alba said members would meet on Monday. The caretaker would serve two months at first.",
+        "António Guterres leaves on 31 December. Unnamed diplomats say Catherine Pollard, a senior UN official from Guyana, has been put forward."
+      ],
+      "kept": [
+        [
+          "The Security Council has failed in 11 votes to pick a new UN chief",
+          "1 of 1 outlet"
+        ],
+        [
+          "A caretaker would serve two months at first",
+          "1 of 1 outlet"
+        ],
+        [
+          "António Guterres's term ends on 31 December",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Who the caretaker will be: Catherine Pollard's name comes from unnamed diplomats"
+      ],
+      "primary": [
+        "Panama's UN ambassador"
+      ],
+      "m": [
+        68,
+        72,
+        50
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "United Nations",
+        "António Guterres",
+        "UN Security Council",
+        "Catherine Pollard"
+      ]
+    },
+    {
+      "id": "w-rubio-somali",
+      "sec": "world",
+      "sub": "Americas",
+      "head": "US clears way to deport Somali refugees without green cards",
+      "say": "The United States has cleared the way to deport Somali refugees who don't have permanent residence. The White House says more than four thousand, four hundred people could face proceedings.",
+      "stand": "Marco Rubio called them a potential security threat; the statement did not explain the consequences it cited.",
+      "body": [
+        "Somalis who came to the US as refugees but have no permanent residence can now face deportation. The State Department announced the decision by Secretary of State Marco Rubio on Friday.",
+        "It said they could have \"serious adverse foreign policy consequences\", but did not say what those were. The White House said it opens the way to cases against more than 4,400 Somali nationals.",
+        "The State Department says more than 150,000 Somalis have been admitted as refugees since 1991."
+      ],
+      "spoken": [
+        "Somalis who came to the US as refugees but have no permanent residence can now face deportation. The State Department announced the decision by Marco Rubio on Friday.",
+        "The White House said it opens the way to cases against more than 4,400 Somali nationals.",
+        "The department said they could have \"serious adverse foreign policy consequences\", but did not say what those were."
+      ],
+      "kept": [
+        [
+          "Somali refugees without green cards can now face deportation",
+          "1 of 1 outlet"
+        ],
+        [
+          "The White House says it could affect more than 4,400 people",
+          "1 of 1 outlet"
+        ],
+        [
+          "The government did not explain the security threat it cited",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "What the \"foreign policy consequences\" are: the statement did not say"
+      ],
+      "primary": [
+        "US State Department",
+        "White House"
+      ],
+      "m": [
+        66,
+        84,
+        55
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Marco Rubio",
+        "Somalia",
+        "Immigration",
+        "Donald Trump",
+        "Refugees"
+      ]
+    },
+    {
+      "id": "w-guantanamo-ruling",
+      "sec": "world",
+      "sub": "Americas",
+      "head": "US judge bars holding migrants at Guantanamo Bay",
+      "say": "A judge in Washington has ruled that the Trump administration can't hold migrants at Guantanamo Bay while they wait to be deported. She said the law doesn't allow detention centres overseas.",
+      "stand": "The judge said the law does not let the government use overseas sites for immigration detention.",
+      "body": [
+        "A US federal judge has ruled that migrants awaiting deportation cannot be held at the Guantanamo Bay naval base in Cuba. Judge Sparkle Sooknanan gave her decision in Washington on Friday.",
+        "She said Congress's authority over detention sites \"stops at the US border\". The case was brought by two Nicaraguans and covers all immigration detainees who are or will be held there.",
+        "The government had argued that the law lets it detain people abroad. It is not clear whether it will appeal."
+      ],
+      "spoken": [
+        "A US federal judge has ruled that migrants awaiting deportation cannot be held at the Guantanamo Bay naval base in Cuba.",
+        "Sparkle Sooknanan said Congress's authority over detention sites \"stops at the US border\".",
+        "The government had argued that the law lets it detain people abroad. It is not clear whether it will appeal."
+      ],
+      "kept": [
+        [
+          "Migrants awaiting deportation cannot be held at Guantanamo",
+          "1 of 1 outlet"
+        ],
+        [
+          "The judge says the law does not allow detention sites abroad",
+          "1 of 1 outlet"
+        ],
+        [
+          "The case covers everyone held there now or in future",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether the government will appeal"
+      ],
+      "primary": [
+        "US District Court, Washington"
+      ],
+      "m": [
+        68,
+        90,
+        60
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Guantanamo Bay",
+        "Immigration",
+        "Donald Trump",
+        "Courts"
+      ]
+    },
+    {
+      "id": "w-mangione-sentence",
+      "sec": "world",
+      "sub": "Americas",
+      "head": "Luigi Mangione jailed for more than 35 years",
+      "say": "Luigi Mangione has been jailed for thirty-five years and four months over the killing of the American health insurance boss Brian Thompson. He faces a separate murder trial in February.",
+      "stand": "He had admitted stalking the health insurance chief Brian Thompson, who was shot in New York in 2024.",
+      "body": [
+        "Luigi Mangione, 28, has been sentenced to 35 years and four months in prison over the killing of Brian Thompson, the head of UnitedHealthcare. A federal judge in New York passed sentence on Friday.",
+        "Mangione pleaded guilty in August to two federal stalking charges resulting in death. Prosecutors had asked for a life sentence, and his lawyers for no more than 25 years.",
+        "Thompson was shot in Manhattan on 4 December 2024. Mangione also faces a New York state trial for second-degree murder, set for 9 February."
+      ],
+      "spoken": [
+        "Luigi Mangione has been sentenced to 35 years and four months in prison over the killing of Brian Thompson, the head of UnitedHealthcare.",
+        "He pleaded guilty in August to two federal stalking charges resulting in death. Prosecutors had asked for a life sentence.",
+        "He also faces a New York state trial for second-degree murder, set for 9 February."
+      ],
+      "kept": [
+        [
+          "Luigi Mangione was jailed for 35 years and four months",
+          "1 of 1 outlet"
+        ],
+        [
+          "He had pleaded guilty to two federal stalking charges",
+          "1 of 1 outlet"
+        ],
+        [
+          "A separate state murder trial is set for 9 February",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "US federal court, New York"
+      ],
+      "m": [
+        72,
+        92,
+        86
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Luigi Mangione",
+        "Brian Thompson",
+        "UnitedHealthcare",
+        "New York",
+        "Courts"
+      ],
+      "fig": [
+        "35 years",
+        "Mangione's federal sentence, plus four months"
+      ]
+    },
+    {
+      "id": "w-chile-arson",
+      "sec": "world",
+      "sub": "Americas",
+      "head": "Seven jailed in Chile for wildfires that killed 138",
+      "say": "Seven firefighters and forestry workers in Chile have been jailed for starting wildfires that killed a hundred and thirty-eight people. Investigators say they wanted to earn overtime.",
+      "stand": "Firefighters and forestry workers got 21 to 38 years for the 2024 fires near Viña del Mar.",
+      "body": [
+        "A court in Chile has jailed seven firefighters and forestry workers for wildfires that killed 138 people. They were given between 21 and 38 years on Friday. Two other defendants were cleared.",
+        "The fires broke out near Viña del Mar in February 2024. Investigators said the group began meeting in October 2023 to plan fires so that they could earn overtime.",
+        "The longest sentence went to Franco Pinto, a former forestry service worker. Prosecutors had sought life terms."
+      ],
+      "spoken": [
+        "A court in Chile has jailed seven firefighters and forestry workers for wildfires that killed 138 people. They were given between 21 and 38 years.",
+        "The fires broke out near Viña del Mar in February 2024. Investigators said the group planned fires so that they could earn overtime.",
+        "Prosecutors had sought life terms."
+      ],
+      "kept": [
+        [
+          "Seven people were jailed for between 21 and 38 years",
+          "1 of 1 outlet"
+        ],
+        [
+          "The 2024 fires near Viña del Mar killed 138 people",
+          "1 of 1 outlet"
+        ],
+        [
+          "Investigators say the group wanted to earn overtime",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Death toll: the report gives 138, while police gave 137 in May 2024"
+      ],
+      "primary": [
+        "Chilean court",
+        "Prosecutors"
+      ],
+      "m": [
+        68,
+        88,
+        86
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Chile",
+        "Wildfires",
+        "Viña del Mar",
+        "Courts"
+      ]
+    },
+    {
+      "id": "w-romania-ships",
+      "sec": "world",
+      "sub": "Europe",
+      "head": "Drones hit three merchant ships off Romania",
+      "say": "Drones have hit three merchant ships off Romania's Black Sea coast. One tanker caught fire, and its captain is missing. Romania hasn't said where the drones came from.",
+      "stand": "A tanker caught fire near Sulina and its captain is missing; the source of the drones is not known.",
+      "body": [
+        "Drones hit three merchant ships off Romania's Black Sea coast on Friday, the authorities say. It happened near the port of Sulina, close to the border with Ukraine.",
+        "The Panama-flagged tanker Oris Sofi caught fire. Thirteen of its 14 crew were rescued, and the captain is missing. The other ships fly the flags of Togo and Cyprus.",
+        "Romania did not say where the drones came from. The Sulina canal is a main export route for Ukraine. Russia has denied waging a hybrid war on European states."
+      ],
+      "spoken": [
+        "Drones hit three merchant ships off Romania's Black Sea coast on Friday, the authorities say. It happened near the port of Sulina, close to the border with Ukraine.",
+        "The tanker Oris Sofi caught fire. The captain is missing, but the rest of its 14 crew were rescued.",
+        "Romania did not say where the drones came from."
+      ],
+      "kept": [
+        [
+          "Three merchant ships were hit on Friday near Sulina",
+          "1 of 1 outlet"
+        ],
+        [
+          "A tanker caught fire and its captain is missing",
+          "1 of 1 outlet"
+        ],
+        [
+          "Romania has not said where the drones came from",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Who launched the drones",
+        "Condition of the cargo ship GMA Sultan"
+      ],
+      "primary": [
+        "Romanian emergency services",
+        "Romanian defence ministry"
+      ],
+      "m": [
+        68,
+        84,
+        38
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Romania",
+        "Black Sea",
+        "Drones",
+        "Ukraine",
+        "Shipping"
+      ]
+    },
+    {
+      "id": "w-iran-weapons",
+      "sec": "world",
+      "sub": "Middle East",
+      "head": "Iran says it has seized nearly 500 smuggled weapons",
+      "say": "Iran says it has seized nearly five hundred smuggled weapons in the past month. It accuses the United States of arming dissidents, a claim that hasn't been independently confirmed.",
+      "stand": "State media accuse the US of arming dissidents; the claim has not been independently confirmed.",
+      "body": [
+        "Iran says its intelligence forces have seized nearly 500 smuggled weapons over the past month. The figure comes from state-run media, reported on Saturday.",
+        "Tehran accuses the United States of continuing to arm dissidents. The reports seen did not say where the weapons were found or include a US response.",
+        "Donald Trump says he needs Congress to pass a defence bill so that his administration can finish the war on Iran."
+      ],
+      "spoken": [
+        "Iran says its intelligence forces have seized nearly 500 smuggled weapons over the past month. The figure comes from state-run media.",
+        "Tehran accuses the United States of continuing to arm dissidents.",
+        "Donald Trump says he needs Congress to pass a defence bill so that his administration can finish the war on Iran."
+      ],
+      "kept": [
+        [
+          "Iran says it seized nearly 500 smuggled weapons in a month",
+          "1 of 1 outlet"
+        ],
+        [
+          "It accuses the US of arming dissidents",
+          "1 of 1 outlet"
+        ],
+        [
+          "The claims come from Iranian state media alone",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Where the weapons were found and who was to receive them"
+      ],
+      "primary": [
+        "Iranian state media"
+      ],
+      "m": [
+        42,
+        45,
+        38
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Iran",
+        "Iran war",
+        "United States",
+        "Donald Trump"
+      ]
+    },
+    {
+      "id": "w-jerusalem-rally",
+      "sec": "world",
+      "sub": "Middle East",
+      "head": "Eleven arrested as right-wing rally in Jerusalem turns violent",
+      "say": "Eleven people were arrested when a right-wing rally in Jerusalem turned violent on Thursday. Benjamin Netanyahu has called another protest, in Tel Aviv on Saturday.",
+      "stand": "Benjamin Netanyahu has called a new protest against Gadi Eisenkot's government in Tel Aviv on Saturday.",
+      "body": [
+        "Police arrested 11 people when a right-wing rally in Jerusalem turned violent on Thursday. Journalists, police officers and Palestinians were attacked. The broadcaster Kan said two of its journalists were assaulted.",
+        "Benjamin Netanyahu has called a mass protest in Tel Aviv on Saturday and says he will be the main speaker. He lost power after an election in late October.",
+        "Prime Minister Gadi Eisenkot condemned the violence as \"racist\". His minister Yair Golan accused Netanyahu of incitement."
+      ],
+      "spoken": [
+        "Police arrested 11 people when a right-wing rally in Jerusalem turned violent on Thursday. Journalists, police officers and Palestinians were attacked.",
+        "Benjamin Netanyahu has called a mass protest in Tel Aviv on Saturday and says he will be the main speaker.",
+        "Gadi Eisenkot condemned the violence as \"racist\"."
+      ],
+      "kept": [
+        [
+          "Police arrested 11 people at a rally in Jerusalem",
+          "1 of 1 outlet"
+        ],
+        [
+          "Journalists, police and Palestinians were attacked",
+          "1 of 1 outlet"
+        ],
+        [
+          "Benjamin Netanyahu has called a new protest for Saturday",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "The government is one of \"lies, deceit and betrayal\"",
+          "Benjamin Netanyahu's opinion"
+        ],
+        [
+          "Netanyahu \"bears full public responsibility\"",
+          "Opinion of a government minister"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "Israeli police"
+      ],
+      "m": [
+        68,
+        78,
+        50
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Israel",
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Jerusalem",
+        "Protests"
+      ]
+    },
+    {
+      "id": "w-crimea-bridge",
+      "sec": "world",
+      "sub": "Europe",
+      "head": "Crimean bridge closed after reported Ukrainian attack",
+      "say": "Traffic on the bridge between Russia and Crimea has been stopped after a reported Ukrainian attack. It came six days before the first of three planned ceasefires over Christmas.",
+      "stand": "A Russian-installed official blamed Kyiv, which had not commented, days before a planned ceasefire.",
+      "body": [
+        "Ukraine has attacked the bridge linking Russia to occupied Crimea, the Russian-installed governor, Sergei Aksyonov, says. Traffic was suspended. He gave no details of damage, and Kyiv did not immediately comment.",
+        "It is the second attack in two months. Ukraine destroyed part of the road section in November. Russia's transport ministry said trains would resume after an inspection.",
+        "Three 48-hour ceasefires are planned between 24 December and 8 January. Russia says they will also cover the Black Sea."
+      ],
+      "spoken": [
+        "Ukraine has attacked the bridge linking Russia to occupied Crimea, according to Sergei Aksyonov, the Russian-installed governor. Traffic was suspended.",
+        "Kyiv did not immediately comment. It is the second attack in two months.",
+        "Three 48-hour ceasefires are planned between 24 December and 8 January."
+      ],
+      "kept": [
+        [
+          "Traffic was stopped on the bridge between Russia and Crimea",
+          "1 of 1 outlet"
+        ],
+        [
+          "A Russian-installed official says Ukraine attacked it",
+          "1 of 1 outlet"
+        ],
+        [
+          "Three 48-hour ceasefires are planned from 24 December",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Extent of the damage",
+        "Whether Ukraine carried out the attack: it has not commented"
+      ],
+      "primary": [
+        "Russian transport ministry",
+        "Sergei Aksyonov"
+      ],
+      "m": [
+        62,
+        66,
+        40
+      ],
+      "src": [
+        [
+          "abc",
+          "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"
+        ]
+      ],
+      "also": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
+        ]
+      ],
+      "tags": [
+        "Crimea",
+        "Ukraine",
+        "Russia",
+        "Ceasefire"
+      ]
+    },
+    {
+      "id": "uk-king-plot",
+      "sec": "uk",
+      "sub": "Security",
+      "head": "Man jailed for 20 years over plot to behead the King",
+      "say": "A twenty-two-year-old from Slough has been jailed for twenty years for preparing terrorist acts. Police say Ilyas Akhtar planned to behead King Charles, and had about fifty knives at home.",
+      "stand": "Ilyas Akhtar, 22, also admitted arson attacks in Slough; his lawyer called the plots fantasies.",
+      "body": [
+        "Ilyas Akhtar, 22, has been jailed for 20 years for preparing terrorist acts between July 2024 and June 2025. He was sentenced at the Old Bailey on Wednesday after pleading guilty.",
+        "Police said he planned to behead King Charles and attack other royals. They found about 50 knives at his home in Slough. He also admitted three arson attacks in the town.",
+        "His lawyer called the plots \"fantasies\". The judge said many were unrealistic, but she had no doubt that his arrest had prevented a deadly attack."
+      ],
+      "spoken": [
+        "Ilyas Akhtar has been jailed for 20 years for preparing terrorist acts. He was sentenced at the Old Bailey on Wednesday after pleading guilty.",
+        "Police said he planned to behead King Charles and attack other royals. They found about 50 knives at his home in Slough.",
+        "His lawyer called the plots \"fantasies\". The judge said she had no doubt that his arrest had prevented a deadly attack."
+      ],
+      "kept": [
+        [
+          "Ilyas Akhtar was jailed for 20 years",
+          "1 of 1 outlet"
+        ],
+        [
+          "Police say he planned to behead King Charles",
+          "1 of 1 outlet"
+        ],
+        [
+          "About 50 knives were found at his home in Slough",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Old Bailey",
+        "Police"
+      ],
+      "m": [
+        70,
+        92,
+        92
+      ],
+      "src": [
+        [
+          "cbs",
+          "https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "King Charles",
+        "Terrorism",
+        "Slough",
+        "Old Bailey",
+        "Counter-terrorism"
+      ]
+    },
+    {
+      "id": "uk-chagos-roadmap",
+      "sec": "uk",
+      "sub": "Security",
+      "head": "Mauritius says it has agreed a Chagos roadmap with the UK",
+      "say": "Mauritius says it has agreed a roadmap with Britain to settle the future of the Chagos Islands. Its prime minister thinks a deal could come within two months, but hasn't given details.",
+      "stand": "Its prime minister says a settlement could come within two months; details have not been published.",
+      "body": [
+        "Mauritius has agreed a \"roadmap\" with the UK to settle the dispute over the Chagos Islands, its prime minister says. Navin Ramgoolam told parliament on Friday that a deal could come within two months.",
+        "He gave no details. A Mauritian team is expected in London in late January or early February. British officials are due to meet US counterparts in January.",
+        "The UK suspended an earlier deal in April after criticism from Donald Trump. It would have kept the Diego Garcia base under a 99-year lease at £101m a year."
+      ],
+      "spoken": [
+        "Mauritius has agreed a \"roadmap\" with the UK to settle the dispute over the Chagos Islands, its prime minister, Navin Ramgoolam, says. He told parliament on Friday that a deal could come within two months.",
+        "The UK suspended an earlier deal in April after criticism from Donald Trump.",
+        "It would have kept the Diego Garcia base under a 99-year lease at £101m a year."
+      ],
+      "kept": [
+        [
+          "Mauritius says it has agreed a roadmap with the UK",
+          "1 of 1 outlet"
+        ],
+        [
+          "Its prime minister says a deal could come within two months",
+          "1 of 1 outlet"
+        ],
+        [
+          "An earlier deal was suspended in April",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "What the roadmap says: no details have been published"
+      ],
+      "primary": [
+        "Prime Minister Navin Ramgoolam"
+      ],
+      "m": [
+        62,
+        74,
+        45
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Chagos Islands",
+        "Mauritius",
+        "Diego Garcia",
+        "Andy Burnham",
+        "Donald Trump"
+      ]
+    },
+    {
+      "id": "uk-bus-plan",
+      "sec": "uk",
+      "sub": "Transport",
+      "head": "Bus fares in England to be capped at £2 from January",
+      "say": "Bus fares are to be capped at two pounds from January under Andy Burnham's ten-year plan. Sixteen and seventeen-year-olds will travel free from 2028, and public control will spread.",
+      "stand": "The 10-year plan also promises public control of all English buses by 2036.",
+      "body": [
+        "A £2 cap on bus fares will start in January 2027, according to Andy Burnham's 10-year plan. Carbon Brief has analysed the plan, which was published on Thursday.",
+        "People aged 16 and 17 will get free bus travel from April 2028. The plan says English buses will be under public control by 2036.",
+        "Transport causes about a third of the UK's greenhouse gas emissions."
+      ],
+      "spoken": [
+        "A £2 cap on bus fares will start in January 2027, according to Andy Burnham's 10-year plan.",
+        "People aged 16 and 17 will get free bus travel from April 2028.",
+        "The plan says English buses will be under public control by 2036."
+      ],
+      "kept": [
+        [
+          "A £2 bus fare cap starts in January 2027",
+          "1 of 1 outlet"
+        ],
+        [
+          "People aged 16 and 17 will travel free from April 2028",
+          "1 of 1 outlet"
+        ],
+        [
+          "English buses are to be under public control by 2036",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Government's 10-year plan"
+      ],
+      "m": [
+        68,
+        86,
+        70
+      ],
+      "src": [
+        [
+          "carbonbrief",
+          "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Buses",
+        "Andy Burnham",
+        "Public transport"
+      ],
+      "fig": [
+        "£2",
+        "bus fare cap from January"
+      ]
+    },
+    {
+      "id": "uk-penmaenmawr",
+      "sec": "uk",
+      "sub": "Transport",
+      "head": "Sinkhole halts trains on North Wales main line",
+      "say": "A sinkhole near Penmaenmawr station stopped trains on the North Wales main line on Thursday. Nothing could run between Llandudno Junction and Holyhead while urgent repairs were made.",
+      "stand": "Trains between Llandudno Junction and Holyhead were cancelled on Thursday for urgent repairs.",
+      "body": [
+        "A sinkhole near Penmaenmawr station in Conwy stopped trains on the North Wales main line on Thursday. Services between Llandudno Junction and Holyhead were cancelled.",
+        "Transport for Wales apologised and expected disruption for the rest of that day. Network Rail was carrying out urgent repairs.",
+        "Avanti West Coast also cancelled services from London Euston to Chester and Holyhead. Limited trains ran between Bangor and Holyhead."
+      ],
+      "spoken": [
+        "A sinkhole near Penmaenmawr station in Conwy stopped trains on the North Wales main line on Thursday. Services between Llandudno Junction and Holyhead were cancelled.",
+        "Network Rail was carrying out urgent repairs, and Transport for Wales apologised."
+      ],
+      "kept": [
+        [
+          "A sinkhole was reported near Penmaenmawr station",
+          "1 of 1 outlet"
+        ],
+        [
+          "Trains to Holyhead were cancelled on Thursday",
+          "1 of 1 outlet"
+        ],
+        [
+          "Network Rail was carrying out urgent repairs",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Size of the sinkhole",
+        "Whether normal service has resumed since Thursday"
+      ],
+      "primary": [
+        "Transport for Wales",
+        "Network Rail"
+      ],
+      "m": [
+        66,
+        84,
+        44
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/penmaenmawr-station-train-line-closed-5HjdpcY_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Trains",
+        "Wales",
+        "Network Rail",
+        "Transport for Wales"
+      ]
+    },
+    {
+      "id": "uk-baldock-water",
+      "sec": "uk",
+      "sub": "Housing",
+      "head": "Burst main leaves 22,000 people short of water",
+      "say": "About twenty-two thousand people in Hertfordshire were hit by a burst water main this week. Schools closed and residents queued for bottled water before supplies came back on Thursday.",
+      "stand": "Schools closed in Baldock and Letchworth before supplies returned on Thursday morning.",
+      "body": [
+        "A burst water main in Baldock, Hertfordshire, affected about 22,000 people, Affinity Water says. The leak began at about 4pm on Wednesday and supplies returned on Thursday morning.",
+        "Hundreds of streets in Baldock, Letchworth and nearby areas were cut off while engineers looked for the leak. Several schools closed and bottled water was handed out.",
+        "The company apologised. It said it was too early to know the cause."
+      ],
+      "spoken": [
+        "A burst water main in Baldock, Hertfordshire, affected about 22,000 people, Affinity Water says. Supplies returned on Thursday morning.",
+        "Several schools closed and bottled water was handed out.",
+        "The company apologised. It said it was too early to know the cause."
+      ],
+      "kept": [
+        [
+          "About 22,000 people in Hertfordshire were affected",
+          "1 of 1 outlet"
+        ],
+        [
+          "Supplies were restored on Thursday morning",
+          "1 of 1 outlet"
+        ],
+        [
+          "Several schools in Baldock and Letchworth closed",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Cause of the burst"
+      ],
+      "primary": [
+        "Affinity Water"
+      ],
+      "m": [
+        66,
+        82,
+        86
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/anglia/2026-12-17/nightmare-scenario-for-thousands-hit-by-burst-water-main"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Water companies",
+        "Affinity Water",
+        "Hertfordshire"
+      ]
+    },
+    {
+      "id": "uk-travelodge",
+      "sec": "uk",
+      "sub": "Housing",
+      "head": "Travelodge stops taking bookings for rough sleepers",
+      "say": "Travelodge has told councils it will no longer take bookings for rough sleepers. The government wants an urgent meeting, and the charity Crisis says vulnerable people could suffer.",
+      "stand": "The government has asked for an urgent meeting; the chain says its hotels are not suitable.",
+      "body": [
+        "Travelodge has told councils it will no longer accept bookings for rough sleepers. Existing bookings will be honoured. The hotel chain says its sites are not suitable for people with complex needs.",
+        "The housing ministry has asked for an urgent meeting. The charity Crisis said the move could make life harder for people in very vulnerable circumstances.",
+        "Andy Burnham had pledged to get rough sleepers off the streets before Christmas."
+      ],
+      "spoken": [
+        "Travelodge has told councils it will no longer accept bookings for rough sleepers. Existing bookings will be honoured.",
+        "The hotel chain says its sites are not suitable for people with complex needs.",
+        "The housing ministry has asked for an urgent meeting. Andy Burnham had pledged to get rough sleepers off the streets before Christmas."
+      ],
+      "kept": [
+        [
+          "Travelodge will no longer take bookings for rough sleepers",
+          "1 of 1 outlet"
+        ],
+        [
+          "Existing bookings will be honoured",
+          "1 of 1 outlet"
+        ],
+        [
+          "The government has asked for an urgent meeting",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Travelodge",
+        "Housing ministry"
+      ],
+      "m": [
+        68,
+        82,
+        64
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/travelodge-no-longer-accept-rough-sleepers-5HjdpZR_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Travelodge",
+        "Homelessness",
+        "Crisis",
+        "Andy Burnham",
+        "Housing"
+      ]
+    },
+    {
+      "id": "uk-redbridge-flytip",
+      "sec": "uk",
+      "sub": "Justice",
+      "head": "Man arrested after 400 tonnes of rubbish dumped in woodland",
+      "say": "About four hundred tonnes of rubbish has been dumped in woodland in east London. Redbridge Council calls it the biggest fly-tip it's ever seen, and one man has been arrested.",
+      "stand": "Redbridge Council says the fly-tip in Woodford Green is the biggest it has ever seen.",
+      "body": [
+        "About 400 tonnes of rubbish has been dumped in woodland at Woodford Green in east London. Redbridge Council says it is the biggest fly-tip it has seen. One man has been arrested.",
+        "The dumping began on 9 November on private land. So far 75 fridges and 45 mattresses have been collected, and 40 containers will be needed.",
+        "Camera footage is being used to trace vehicles that entered the site."
+      ],
+      "spoken": [
+        "About 400 tonnes of rubbish has been dumped in woodland at Woodford Green in east London. Redbridge Council says it is the biggest fly-tip it has seen.",
+        "One man has been arrested. So far 75 fridges and 45 mattresses have been collected.",
+        "Camera footage is being used to trace vehicles that entered the site."
+      ],
+      "kept": [
+        [
+          "About 400 tonnes of rubbish was dumped in woodland",
+          "1 of 1 outlet"
+        ],
+        [
+          "One man has been arrested",
+          "1 of 1 outlet"
+        ],
+        [
+          "75 fridges and 45 mattresses have been collected so far",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Cost of the clean-up: the report gives both thousands and tens of thousands of pounds"
+      ],
+      "primary": [
+        "Redbridge Council"
+      ],
+      "m": [
+        66,
+        78,
+        64
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/fly-tippers-dump-400-tonnes-rubbish-5HjdpZ9_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Fly-tipping",
+        "Redbridge",
+        "London",
+        "Waste"
+      ],
+      "fig": [
+        "400",
+        "tonnes of rubbish dumped"
+      ]
+    },
+    {
+      "id": "uk-dunlop-parole",
+      "sec": "uk",
+      "sub": "Justice",
+      "head": "Minister asks for rethink on release of double jeopardy killer",
+      "say": "The Justice Secretary wants the Parole Board to think again about releasing Billy Dunlop. He was the first person to be retried for murder after the double jeopardy law changed.",
+      "stand": "Billy Dunlop's release is paused while the Parole Board looks again at its decision.",
+      "body": [
+        "Justice Secretary Alex Norris has formally asked the Parole Board to reconsider freeing Billy Dunlop. His release is paused while a board member reviews the decision.",
+        "Dunlop, 63, murdered a 22-year-old woman in Billingham in 1989. He was jailed for life in 2006, the first person to be retried after the double jeopardy law changed.",
+        "The victim's family expects to hear the outcome by the end of January."
+      ],
+      "spoken": [
+        "Alex Norris has formally asked the Parole Board to reconsider freeing Billy Dunlop. His release is paused while a board member reviews the decision.",
+        "Dunlop murdered a 22-year-old woman in Billingham in 1989. He was the first person to be retried after the double jeopardy law changed.",
+        "The victim's family expects to hear the outcome by the end of January."
+      ],
+      "kept": [
+        [
+          "The Justice Secretary has asked for a review of the decision",
+          "1 of 1 outlet"
+        ],
+        [
+          "Billy Dunlop's release is paused for now",
+          "1 of 1 outlet"
+        ],
+        [
+          "He was the first person retried after the law changed",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Justice Secretary Alex Norris",
+        "Parole Board"
+      ],
+      "m": [
+        68,
+        90,
+        56
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/tyne-tees/2026-12-17/justice-secretary-formally-requests-review-of-double-jeopardy-killers-release"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Parole Board",
+        "Alex Norris",
+        "Billy Dunlop",
+        "Courts",
+        "Billingham"
+      ]
+    },
+    {
+      "id": "uk-udogie-charges",
+      "sec": "uk",
+      "sub": "Justice",
+      "head": "Two charged over alleged threats to Spurs player Udogie",
+      "say": "Two men have been charged with blackmail after the Tottenham defender Destiny Udogie was allegedly threatened. One, a football agent, is also accused of having an imitation gun.",
+      "stand": "A football agent is accused of blackmail and possessing an imitation gun; a court date is set for January.",
+      "body": [
+        "Two men have been charged over an alleged plot to blackmail the Tottenham defender Destiny Udogie. The Metropolitan Police announced the charges on Thursday.",
+        "Football agent Tobi Alabi, 33, is charged with blackmail and possessing an imitation firearm with intent to cause fear of violence. Phillip D'Souza, 42, is charged with blackmail.",
+        "The inquiry began in September 2025 after police were called to Barnet, north London. Both men are due at Willesden Magistrates' Court on 12 January."
+      ],
+      "spoken": [
+        "Two men have been charged over an alleged plot to blackmail the Tottenham defender Destiny Udogie. The Metropolitan Police announced the charges on Thursday.",
+        "Tobi Alabi is charged with blackmail and possessing an imitation firearm. Phillip D'Souza is charged with blackmail.",
+        "Both men are due at Willesden Magistrates' Court on 12 January."
+      ],
+      "kept": [
+        [
+          "Two men are charged with blackmail",
+          "1 of 1 outlet"
+        ],
+        [
+          "One is also accused of having an imitation firearm",
+          "1 of 1 outlet"
+        ],
+        [
+          "Both are due in court on 12 January",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Metropolitan Police",
+        "Crown Prosecution Service"
+      ],
+      "m": [
+        70,
+        92,
+        72
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/two-men-charged-after-tottenham-star-threatened-with-gun-by-football-agent"
+        ]
+      ],
+      "also": [
+        [
+          "skysports",
+          "https://www.skysports.com/football/news/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent"
+        ]
+      ],
+      "tags": [
+        "Destiny Udogie",
+        "Tottenham Hotspur",
+        "Metropolitan Police",
+        "Courts"
+      ]
+    },
+    {
+      "id": "uk-grooming-inquiry",
+      "sec": "uk",
+      "sub": "Justice",
+      "head": "Ex-detective tells inquiry officials avoided grooming cases",
+      "say": "A former detective has told the grooming gangs inquiry that people in power avoided the cases because they feared race riots. Maggie Oliver left Greater Manchester Police in 2012.",
+      "stand": "Maggie Oliver told the national inquiry that fear of race riots held back action against gangs.",
+      "body": [
+        "The former detective Maggie Oliver has told the Grooming Gang Inquiry that people in power avoided cases because of a \"fear of race riots\". She left Greater Manchester Police in 2012.",
+        "A survivor also gave evidence. She said she was prosecuted as a teenager for allegedly bringing other girls to the gang that abused her. She wants her convictions overturned.",
+        "The inquiry is looking at gangs in England and Wales and how institutions responded. The report seen carried no response from police or prosecutors."
+      ],
+      "spoken": [
+        "The former detective Maggie Oliver has told the Grooming Gang Inquiry that people in power avoided cases because of a \"fear of race riots\". She left Greater Manchester Police in 2012.",
+        "A survivor said she was prosecuted as a teenager for allegedly bringing other girls to the gang that abused her. She wants her convictions overturned."
+      ],
+      "kept": [
+        [
+          "Maggie Oliver says officials avoided grooming cases",
+          "1 of 1 outlet"
+        ],
+        [
+          "She told the inquiry they feared race riots",
+          "1 of 1 outlet"
+        ],
+        [
+          "A survivor wants her own convictions overturned",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Response of the police and prosecutors to the evidence"
+      ],
+      "primary": [
+        "Evidence to the Grooming Gang Inquiry"
+      ],
+      "m": [
+        52,
+        74,
+        54
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/race-riot-fear-grooming-gang-inquiry-maggie-oliver-5HjdpZx_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Grooming gangs",
+        "Maggie Oliver",
+        "Greater Manchester Police",
+        "Public inquiries"
+      ]
+    },
+    {
+      "id": "p-burnham-king",
+      "sec": "politics",
+      "sub": "Policy",
+      "head": "Burnham denies rift with the King over House of Lords plan",
+      "say": "Andy Burnham says there's no rift with King Charles over his plan to replace the House of Lords. He described Buckingham Palace's rare public comment as a very reasonable statement.",
+      "stand": "The prime minister called Buckingham Palace's rare comment \"a very reasonable statement\".",
+      "body": [
+        "Andy Burnham has denied a rift with King Charles over his plan to replace the House of Lords. He told the BBC on Friday that he did not think the King was upset.",
+        "Buckingham Palace had said on Thursday that it was discussing the practical details with the government. It stressed the need to protect the existing strengths of the Lords.",
+        "Burnham wants an elected \"Senate of the Nations and Regions\" in place before the 2029 election. He has not said when the bill will be introduced."
+      ],
+      "spoken": [
+        "Andy Burnham has denied a rift with King Charles over his plan to replace the House of Lords. He told the BBC on Friday that he did not think the King was upset.",
+        "Buckingham Palace had stressed the need to protect the existing strengths of the Lords. Burnham called that \"a very reasonable statement\".",
+        "He has not said when the bill will be introduced."
+      ],
+      "kept": [
+        [
+          "Andy Burnham says he does not think the King is upset",
+          "1 of 1 outlet"
+        ],
+        [
+          "Buckingham Palace had made a rare comment on the plan",
+          "1 of 1 outlet"
+        ],
+        [
+          "He has not said when the bill will be introduced",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "When the bill will go to the House of Commons"
+      ],
+      "primary": [
+        "Andy Burnham's BBC interview",
+        "Buckingham Palace"
+      ],
+      "m": [
+        72,
+        84,
+        60
+      ],
+      "src": [
+        [
+          "abc",
+          "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446"
+        ]
+      ],
+      "also": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-18/why-the-palaces-reaction-to-pms-plans-to-scrap-the-lords-is-significant"
+        ]
+      ],
+      "tags": [
+        "Andy Burnham",
+        "King Charles",
+        "House of Lords",
+        "Buckingham Palace"
+      ]
+    },
+    {
+      "id": "p-duterte-accepts",
+      "sec": "politics",
+      "sub": "Parties",
+      "head": "Sara Duterte accepts removal and asks supporters not to protest",
+      "say": "Sara Duterte says she'll accept her removal as vice-president of the Philippines, and has asked her followers not to protest. She still calls the trial rigged and could go to court.",
+      "stand": "The ousted Philippine vice-president still says the trial was rigged and may go to the Supreme Court.",
+      "body": [
+        "Sara Duterte says she will comply with her removal as vice-president of the Philippines. She asked her supporters not to protest. She was speaking in Davao City on Friday, a day after the verdict.",
+        "The Senate found her guilty over unexplained wealth and barred her from public office for life. She denies wrongdoing and says the trial was rigged.",
+        "She has not ruled out going to the Supreme Court. Her lawyers will advise her next year."
+      ],
+      "spoken": [
+        "Sara Duterte says she will comply with her removal as vice-president of the Philippines. She asked her supporters not to protest.",
+        "The Senate found her guilty over unexplained wealth and barred her from public office for life. She denies wrongdoing and says the trial was rigged.",
+        "She has not ruled out going to the Supreme Court."
+      ],
+      "kept": [
+        [
+          "Sara Duterte says she will comply with her removal",
+          "1 of 1 outlet"
+        ],
+        [
+          "She asked her supporters not to protest",
+          "1 of 1 outlet"
+        ],
+        [
+          "She has not ruled out a Supreme Court challenge",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "The vice-presidency was stolen from her",
+          "Sara Duterte's own claim about the verdict"
+        ]
+      ],
+      "open": [
+        "Whether she will go to the Supreme Court"
+      ],
+      "primary": [
+        "Sara Duterte's statement to reporters",
+        "Philippine Senate"
+      ],
+      "m": [
+        70,
+        84,
+        66
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
+        ]
+      ],
+      "also": [
+        [
+          "abc",
+          "https://www.abc.net.au/news/2026-12-19/sara-duterte-impeachment-explained/107519054"
+        ]
+      ],
+      "tags": [
+        "Sara Duterte",
+        "Philippines",
+        "Impeachment"
+      ]
+    },
+    {
+      "id": "p-smartphone-ban",
+      "sec": "politics",
+      "sub": "Policy",
+      "head": "Burnham proposes smartphone ban for primary-age children",
+      "say": "Andy Burnham wants to stop primary-school-aged children from owning smartphones. ITV News says the idea is in his ten-year plan, driven by worries about the effect of screen time.",
+      "stand": "ITV News reported that the idea is part of the 10-year plan, because of worries about screen time.",
+      "body": [
+        "Andy Burnham wants to ban children of primary school age from owning smartphones, ITV News reported on Wednesday. It said the proposal was in his 10-year plan, which came out the next day.",
+        "The government is worried about the effect of screen time on children.",
+        "Burnham called the plan a \"fundamental reset of how the country is run\". Opponents say he has avoided big decisions in office."
+      ],
+      "spoken": [
+        "Andy Burnham wants to ban children of primary school age from owning smartphones, ITV News reported on Wednesday. It said the proposal was in his 10-year plan.",
+        "The government is worried about the effect of screen time on children."
+      ],
+      "kept": [
+        [
+          "Primary-age children would not be allowed smartphones",
+          "1 of 1 outlet"
+        ],
+        [
+          "The idea is part of the 10-year plan, ITV News reported",
+          "1 of 1 outlet"
+        ],
+        [
+          "Ministers are worried about the effect of screen time",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "How a ban would work and when it would start"
+      ],
+      "primary": [
+        "Government's 10-year plan, as reported before publication"
+      ],
+      "m": [
+        60,
+        66,
+        50
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain"
+        ]
+      ],
+      "also": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/children-smartphones-public-health-burnham-plan-5Hjdpcr_2/"
+        ]
+      ],
+      "tags": [
+        "Andy Burnham",
+        "Smartphones",
+        "Children",
+        "Online safety"
+      ]
+    },
+    {
+      "id": "p-third-country-returns",
+      "sec": "politics",
+      "sub": "Policy",
+      "head": "UK explores deporting failed asylum seekers to third countries",
+      "say": "The Home Secretary is looking at deals to send failed asylum seekers to other countries, LBC reports. Andy Burnham says the plan won't be similar to the last government's Rwanda scheme.",
+      "stand": "LBC says Shabana Mahmood is looking at deals; Andy Burnham says it would not be like the Rwanda scheme.",
+      "body": [
+        "The Home Secretary, Shabana Mahmood, is looking at a deal with other countries to take failed asylum seekers, LBC reports. The government has not confirmed this.",
+        "Andy Burnham said on Thursday that his approach \"won't be similar to Rwanda\". He also said the government could do \"something similar ourselves\".",
+        "He promised more steps to remove people with no right to stay, including dangerous criminals. He said net migration was at its lowest for 30 years."
+      ],
+      "spoken": [
+        "Shabana Mahmood is looking at a deal with other countries to take failed asylum seekers, LBC reports. The government has not confirmed this.",
+        "Andy Burnham said on Thursday that his approach \"won't be similar to Rwanda\".",
+        "He promised more steps to remove people with no right to stay."
+      ],
+      "kept": [
+        [
+          "The Home Secretary is looking at third-country deals, LBC says",
+          "1 of 1 outlet"
+        ],
+        [
+          "Andy Burnham says it will not be similar to Rwanda",
+          "1 of 1 outlet"
+        ],
+        [
+          "He promised more removals of people with no right to stay",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Which countries might take part: no deal has been confirmed"
+      ],
+      "primary": [
+        "Andy Burnham's statement on the 10-year plan"
+      ],
+      "m": [
+        54,
+        66,
+        42
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/migrants-home-secretary-rwanda-style-deportation-deal-5HjdpcK_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Shabana Mahmood",
+        "Andy Burnham",
+        "Immigration",
+        "Asylum",
+        "Rwanda"
+      ]
+    },
+    {
+      "id": "p-epstein-challenge",
+      "sec": "politics",
+      "sub": "Policy",
+      "head": "US justice department to fight new Epstein files law",
+      "say": "The US Justice Department plans to fight the new law on the Jeffrey Epstein files. Todd Blanche says it has already obeyed the original law, though members of Congress disagree.",
+      "stand": "Todd Blanche says the department has obeyed the original law; members of Congress have criticised its redactions.",
+      "body": [
+        "The US Justice Department plans to challenge the new Epstein files law in court, Attorney General Todd Blanche said on Thursday. Congress passed it that day by overriding Donald Trump's veto.",
+        "The law lets members of Congress, state attorneys general and survivors sue if they think files have been held back. Blanche says the department has complied with the original law from 2025.",
+        "He said he did not yet know what would be challenged, because nobody had sued. CBS News found questionable redactions and missing emails in June."
+      ],
+      "spoken": [
+        "The US Justice Department plans to challenge the new Epstein files law in court, Todd Blanche said on Thursday.",
+        "The law lets members of Congress, state attorneys general and survivors sue if they think files have been held back.",
+        "Blanche says the department has complied with the original law from 2025. CBS News found questionable redactions and missing emails in June."
+      ],
+      "kept": [
+        [
+          "The Justice Department plans to challenge the new law",
+          "1 of 1 outlet"
+        ],
+        [
+          "The law lets survivors and states sue for files",
+          "1 of 1 outlet"
+        ],
+        [
+          "Todd Blanche says the department has already complied",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "What exactly the department will challenge"
+      ],
+      "primary": [
+        "Attorney General Todd Blanche",
+        "US Congress votes"
+      ],
+      "m": [
+        72,
+        88,
+        56
+      ],
+      "src": [
+        [
+          "cbs",
+          "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Jeffrey Epstein",
+        "Todd Blanche",
+        "US Congress",
+        "Donald Trump"
+      ]
+    },
+    {
+      "id": "p-tammy-bruce",
+      "sec": "politics",
+      "sub": "Parties",
+      "head": "Trump fires his deputy UN ambassador, Tammy Bruce",
+      "say": "Donald Trump has fired his deputy ambassador to the United Nations, Tammy Bruce. She confirmed that she'd left, and says she'll tell her story on her own terms.",
+      "stand": "An unnamed official confirmed the dismissal; no official reason has been given.",
+      "body": [
+        "Donald Trump has dismissed the deputy US ambassador to the United Nations, Tammy Bruce. An unnamed official said it took effect on Wednesday. Bruce said on Thursday that her last day had been the day before.",
+        "No official reason was given. The Wall Street Journal reported last week that she had written a memo accusing Ambassador Mike Waltz of retaliating against her.",
+        "Waltz is also leaving, to become White House press secretary next month. Both top US jobs at the UN will then be open."
+      ],
+      "spoken": [
+        "Donald Trump has dismissed the deputy US ambassador to the United Nations, Tammy Bruce. She said on Thursday that her last day had been the day before.",
+        "No official reason was given.",
+        "Mike Waltz is also leaving, to become White House press secretary next month. Both top US jobs at the UN will then be open."
+      ],
+      "kept": [
+        [
+          "Tammy Bruce has lost her job as deputy UN ambassador",
+          "1 of 1 outlet"
+        ],
+        [
+          "No official reason has been given",
+          "1 of 1 outlet"
+        ],
+        [
+          "Ambassador Mike Waltz is leaving next month too",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Why she was dismissed"
+      ],
+      "primary": [
+        "Tammy Bruce's social media post"
+      ],
+      "m": [
+        70,
+        68,
+        78
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/trump-fires-his-deputy-un-ambassador-tammy-bruce"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Tammy Bruce",
+        "Donald Trump",
+        "Mike Waltz",
+        "United Nations"
+      ]
+    },
+    {
+      "id": "p-kosovo-brawl",
+      "sec": "politics",
+      "sub": "Parties",
+      "head": "Brawl in Kosovo parliament after ex-prime minister slaps rival",
+      "say": "Police were called into Kosovo's parliament on Thursday after a brawl. The former prime minister Ramush Haradinaj had slapped a lawmaker from the ruling party during a budget debate.",
+      "stand": "Ramush Haradinaj admitted he was wrong, but said he would do the same again if necessary.",
+      "body": [
+        "A fight broke out in Kosovo's parliament on Thursday after the former prime minister Ramush Haradinaj slapped a ruling party lawmaker. The speaker called police into the chamber.",
+        "Members were debating next year's budget. Shortly before, another member of Haradinaj's party had thrown water at Prime Minister Albin Kurti.",
+        "Haradinaj said his actions were wrong but that he would do the same again if necessary. The other man, Salih Zyba, has not commented."
+      ],
+      "spoken": [
+        "A fight broke out in Kosovo's parliament on Thursday after Ramush Haradinaj slapped a ruling party lawmaker. The speaker called police into the chamber.",
+        "Shortly before, another member of his party had thrown water at Albin Kurti.",
+        "Haradinaj said his actions were wrong but that he would do the same again if necessary."
+      ],
+      "kept": [
+        [
+          "Ramush Haradinaj slapped a ruling party lawmaker",
+          "1 of 1 outlet"
+        ],
+        [
+          "Police were called into the chamber",
+          "1 of 1 outlet"
+        ],
+        [
+          "Water had been thrown at the prime minister shortly before",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Kosovo parliament"
+      ],
+      "m": [
+        70,
+        76,
+        86
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/brawl-kosovo-parliament-slap-5HjdpcR_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Kosovo",
+        "Ramush Haradinaj",
+        "Albin Kurti"
+      ]
+    },
+    {
+      "id": "p-portugal-integration",
+      "sec": "politics",
+      "sub": "Policy",
+      "head": "Portugal sets out plan for migrants, with pay to return home",
+      "say": "Portugal has published a national plan for migrants, with forty-three measures. It includes money for people who choose to leave, and medical checks before others arrive.",
+      "stand": "The 43 measures include medical checks before arrival and a voluntary return programme.",
+      "body": [
+        "Portugal's government presented a national integration plan for migrants on Friday. It has 43 measures and €107.8m of European funding.",
+        "One offers financial help to immigrants who choose to go home because they have not settled. Another brings in medical checks and vaccination records before people arrive.",
+        "The minister António Leitão Amaro said people who did not follow the rules could have to leave. Two new service centres are expected in Lisbon and Porto in 2027."
+      ],
+      "spoken": [
+        "Portugal's government presented a national integration plan for migrants on Friday. It has 43 measures and €107.8m of European funding.",
+        "One offers financial help to immigrants who choose to go home. Another brings in medical checks before people arrive.",
+        "António Leitão Amaro said people who did not follow the rules could have to leave."
+      ],
+      "kept": [
+        [
+          "The plan has 43 measures",
+          "1 of 1 outlet"
+        ],
+        [
+          "Migrants who choose to go home will get financial help",
+          "1 of 1 outlet"
+        ],
+        [
+          "Medical checks will take place before arrival",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "\"The biggest demographic shock in living memory\"",
+          "A minister's characterisation"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "Portuguese government"
+      ],
+      "m": [
+        64,
+        86,
+        74
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Portugal",
+        "Immigration",
+        "European Union"
+      ]
+    },
+    {
+      "id": "p-eu-budget-january",
+      "sec": "politics",
+      "sub": "Policy",
+      "head": "EU must agree long-term budget in January, says Irish minister",
+      "say": "European governments need to agree on their next long-term budget in January, an Irish minister has warned. Thomas Byrne says time is running out and countries are still divided.",
+      "stand": "Ireland's six-month presidency is ending with member states still divided over spending.",
+      "body": [
+        "EU governments should reach a deal on the next long-term budget in January, the Irish minister Thomas Byrne has told Euronews. He warned that time was starting to run out.",
+        "Member states are still divided over what to spend money on and who should pay. Ireland's six months chairing EU meetings are ending, and Lithuania takes over in January.",
+        "Byrne said membership talks with Ukraine, Moldova and Montenegro had moved forward under Ireland."
+      ],
+      "spoken": [
+        "EU governments should reach a deal on the next long-term budget in January, according to the Irish minister Thomas Byrne. He warned that time was starting to run out.",
+        "Member states are still divided over what to spend money on and who should pay.",
+        "Lithuania takes over from Ireland in January as chair of EU meetings."
+      ],
+      "kept": [
+        [
+          "Thomas Byrne wants a budget deal in January",
+          "1 of 1 outlet"
+        ],
+        [
+          "Countries are divided over spending and who pays",
+          "1 of 1 outlet"
+        ],
+        [
+          "Lithuania takes over the EU presidency in January",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "Enlargement was a major success",
+          "The minister's view of his own government's presidency"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "Interview with Thomas Byrne"
+      ],
+      "m": [
+        56,
+        66,
+        58
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/eu-governments-must-agree-budget-deal-in-january-irish-minister-warns"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "European Union",
+        "Ireland",
+        "Thomas Byrne",
+        "Lithuania"
+      ]
+    },
+    {
+      "id": "b-nvidia-jump",
+      "sec": "business",
+      "sub": "Markets",
+      "head": "Nvidia shares jump almost 12% after Lutnick backs its boss",
+      "say": "Nvidia's shares jumped by almost twelve percent on Thursday. America's commerce secretary had told senators he didn't think the chip firm's boss, Jensen Huang, should be charged.",
+      "stand": "The commerce secretary told senators that Jensen Huang should not be charged over chips sent to China.",
+      "body": [
+        "Nvidia shares rose by almost 12% on Thursday. It followed comments by US Commerce Secretary Howard Lutnick, who told a Senate hearing he did not believe the chief executive, Jensen Huang, should be charged.",
+        "Senators are looking at how Nvidia's AI chips reached China. US officials suspect the Singapore firm Megaspeed of passing them on, which it denies.",
+        "Other chipmakers also gained. AMD rose 11.6% and Broadcom 7.9%."
+      ],
+      "spoken": [
+        "Nvidia shares rose by almost 12% on Thursday.",
+        "It followed comments by Howard Lutnick, who told a Senate hearing he did not believe Jensen Huang should be charged.",
+        "Senators are looking at how Nvidia's AI chips reached China. US officials suspect the Singapore firm Megaspeed of passing them on, which it denies."
+      ],
+      "kept": [
+        [
+          "Nvidia shares rose by almost 12% on Thursday",
+          "2 of 2 outlets"
+        ],
+        [
+          "Howard Lutnick says Jensen Huang should not be charged",
+          "1 of 2 outlets"
+        ],
+        [
+          "Senators are asking how its chips reached China",
+          "2 of 2 outlets"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Exact rise: reports give 11.75% or 11.9%"
+      ],
+      "primary": [
+        "US Senate banking committee hearing",
+        "Market data"
+      ],
+      "m": [
+        88,
+        86,
+        58
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges"
+        ],
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/sp-500-soars-32-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying"
+        ]
+      ],
+      "also": [
+        [
+          "techcrunch",
+          "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+        ]
+      ],
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Howard Lutnick",
+        "Stock markets",
+        "China"
+      ]
+    },
+    {
+      "id": "b-wall-street-rally",
+      "sec": "business",
+      "sub": "Markets",
+      "head": "Wall Street has one of its best days of the year",
+      "say": "Wall Street had one of its best days of the year on Thursday, as shares in AI companies bounced back. The S and P five hundred rose more than three percent, and the Dow was up too.",
+      "stand": "The S&P 500 rose 3.2% on Thursday as shares in AI companies recovered.",
+      "body": [
+        "The S&P 500 rose 3.2% on Thursday, its second-best day of the year. The Dow Jones gained 2.2% and the Nasdaq 4.1%. Shares in AI companies led the way.",
+        "Oracle rose 6.8% after reporting better results than expected. The S&P 500 is still about 8% below its record.",
+        "The yield on 10-year US government bonds rose to 4.99%. In London the FTSE 100 gained 0.9%."
+      ],
+      "spoken": [
+        "The S&P 500 rose 3.2% on Thursday, its second-best day of the year. Shares in AI companies led the way.",
+        "Oracle rose 6.8% after reporting better results than expected.",
+        "The S&P 500 is still about 8% below its record."
+      ],
+      "kept": [
+        [
+          "The S&P 500 rose 3.2% on Thursday",
+          "1 of 1 outlet"
+        ],
+        [
+          "It was its second-best day of the year",
+          "1 of 1 outlet"
+        ],
+        [
+          "The index is still about 8% below its record",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Market data"
+      ],
+      "m": [
+        70,
+        90,
+        84
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/sp-500-soars-32-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Stock markets",
+        "Wall Street",
+        "Artificial intelligence",
+        "Oracle"
+      ]
+    },
+    {
+      "id": "b-boj-rise",
+      "sec": "business",
+      "sub": "Economy",
+      "head": "Japan raises interest rates to 31-year high",
+      "say": "Japan's central bank has raised interest rates to about one and a half percent, the highest for thirty-one years. It's the third rise this year, as the bank tries to steady inflation.",
+      "stand": "The Bank of Japan moved its main rate to about 1.5%, its third rise this year.",
+      "body": [
+        "The Bank of Japan has raised its main interest rate to about 1.5%, from 1.25%. That is the highest for 31 years. Friday's move had been widely expected.",
+        "The bank also raised rates in June and September. It wants to bring inflation close to its 2% target, and pointed to strong demand from AI investment.",
+        "The yen is weak, at about 161 to the dollar, compared with about 155 a year ago. That pushes up the cost of imports."
+      ],
+      "spoken": [
+        "The Bank of Japan has raised its main interest rate to about 1.5%, from 1.25%. That is the highest for 31 years.",
+        "The bank also raised rates in June and September. It wants to bring inflation close to its 2% target.",
+        "The yen is weak, at about 161 to the dollar, which pushes up the cost of imports."
+      ],
+      "kept": [
+        [
+          "The Bank of Japan raised its rate to about 1.5%",
+          "1 of 1 outlet"
+        ],
+        [
+          "That is the highest for 31 years",
+          "1 of 1 outlet"
+        ],
+        [
+          "It also raised rates in June and September",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Bank of Japan"
+      ],
+      "m": [
+        72,
+        92,
+        92
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Bank of Japan",
+        "Interest rates",
+        "Japan",
+        "Inflation"
+      ],
+      "fig": [
+        "31 years",
+        "since Japan's rates were this high"
+      ]
+    },
+    {
+      "id": "b-entity-list",
+      "sec": "business",
+      "sub": "Trade",
+      "head": "US adds 47 organisations to its trade blacklist",
+      "say": "The United States has added forty-seven organisations to its trade blacklist. One is an Indonesian arm of Megaspeed, the company suspected of sending Nvidia chips to China.",
+      "stand": "An Indonesian arm of Megaspeed is among them; the firm is being investigated over Nvidia chips.",
+      "body": [
+        "The US has added 47 organisations to its Entity List, which restricts access to advanced American technology. The Commerce Department announced it on Friday.",
+        "One is the Indonesian arm of Megaspeed, a cloud computing firm from Singapore. The department said there was a \"significant risk\" that it would divert advanced computing goods.",
+        "Megaspeed was added to the list in late November. The US and Singapore are investigating alleged smuggling of Nvidia chips to China."
+      ],
+      "spoken": [
+        "The US has added 47 organisations to its Entity List, which restricts access to advanced American technology.",
+        "One is the Indonesian arm of Megaspeed, a cloud computing firm from Singapore. The Commerce Department said there was a \"significant risk\" that it would divert advanced computing goods.",
+        "Megaspeed was added to the list in late November."
+      ],
+      "kept": [
+        [
+          "47 organisations were added to the list on Friday",
+          "1 of 1 outlet"
+        ],
+        [
+          "They include an Indonesian arm of Megaspeed",
+          "1 of 1 outlet"
+        ],
+        [
+          "The listing limits access to advanced US technology",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "A former Megaspeed executive is a Chinese spy",
+          "Unproven suspicion, denied by Beijing"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "US Commerce Department"
+      ],
+      "m": [
+        68,
+        92,
+        80
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Trade",
+        "Megaspeed",
+        "Nvidia",
+        "China",
+        "Indonesia"
+      ]
+    },
+    {
+      "id": "b-tariff-refunds",
+      "sec": "business",
+      "sub": "Trade",
+      "head": "Small US importers to get access to tariff refunds",
+      "say": "Small American importers will be able to claim back tariffs that the Supreme Court ruled were illegal. They could recover up to thirty billion dollars, under a court agreement.",
+      "stand": "They could recover up to $30bn under a court agreement filed on Friday.",
+      "body": [
+        "Smaller US importers will be able to claim refunds of tariffs that were ruled illegal. The Trump administration agreed to the change in a court filing in New York on Friday.",
+        "They could recover up to $30bn. The government has 60 days to update its electronic refund system, and is still considering an appeal on a related ruling.",
+        "The Supreme Court ruled against the tariffs in February. By 24 November, $138bn of an estimated $166bn had been paid back."
+      ],
+      "spoken": [
+        "Smaller US importers will be able to claim refunds of tariffs that were ruled illegal. The Trump administration agreed to the change in a court filing in New York on Friday.",
+        "They could recover up to $30bn. The government has 60 days to update its refund system.",
+        "By 24 November, $138bn of an estimated $166bn had been paid back."
+      ],
+      "kept": [
+        [
+          "Small importers can now claim refunds of illegal tariffs",
+          "1 of 1 outlet"
+        ],
+        [
+          "They could recover up to $30bn",
+          "1 of 1 outlet"
+        ],
+        [
+          "$138bn had already been repaid by 24 November",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether the government will appeal a related ruling"
+      ],
+      "primary": [
+        "Court filing in New York",
+        "US customs figures"
+      ],
+      "m": [
+        70,
+        90,
+        66
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Tariffs",
+        "Donald Trump",
+        "Trade",
+        "US Supreme Court"
+      ]
+    },
+    {
+      "id": "b-ikea-shops",
+      "sec": "business",
+      "sub": "Companies",
+      "head": "IKEA to open at least 200 smaller shops in two years",
+      "say": "The biggest IKEA retailer plans to open between two and three hundred small shops over two years. They'll be about a tenth of the size of its usual stores, and sell meatballs too.",
+      "stand": "The new \"IKEA Shops\" will be about a tenth of the size of its usual stores.",
+      "body": [
+        "Ingka Group, the largest IKEA retailer, plans to open 200 to 300 smaller shops over the next two years. They will be called IKEA Shops and average one-tenth of the size of a usual store.",
+        "They will mostly be in retail parks and shopping centres, with a strong focus on Europe. They will sell popular furniture, everyday items and some food.",
+        "The company plans to invest up to €1.2bn by the 2029 financial year. It says that could create up to 9,000 jobs."
+      ],
+      "spoken": [
+        "Ingka Group, the largest IKEA retailer, plans to open 200 to 300 smaller shops over the next two years. They will average one-tenth of the size of a usual store.",
+        "They will mostly be in retail parks and shopping centres, with a strong focus on Europe.",
+        "The company says the plan could create up to 9,000 jobs."
+      ],
+      "kept": [
+        [
+          "200 to 300 smaller shops will open over two years",
+          "1 of 1 outlet"
+        ],
+        [
+          "They will be about a tenth of the usual size",
+          "1 of 1 outlet"
+        ],
+        [
+          "The company says up to 9,000 jobs could be created",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Ingka Group"
+      ],
+      "m": [
+        66,
+        86,
+        80
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "IKEA",
+        "Retail",
+        "Jobs",
+        "Europe"
+      ]
+    },
+    {
+      "id": "b-uk-confidence",
+      "sec": "business",
+      "sub": "Economy",
+      "head": "UK shoppers as gloomy as last month, survey finds",
+      "say": "British shoppers are no more cheerful than they were last month. The GfK confidence index stayed at minus twenty-two in December, and every main measure is worse than a year ago.",
+      "stand": "GfK's confidence index stayed at minus 22 in December, with every measure worse than a year ago.",
+      "body": [
+        "UK consumer confidence did not change in December, according to GfK. Its index stayed at minus 22, and all the main measures were lower than a year earlier.",
+        "People were slightly more positive about their own finances, where the score rose three points to minus 2. Expectations for the economy fell three points to minus 35.",
+        "Neil Bellamy of GfK said shoppers were \"weighing up every purchase\". The score for major purchases fell two points to minus 19."
+      ],
+      "spoken": [
+        "UK consumer confidence did not change in December, according to GfK. Its index stayed at minus 22.",
+        "People were slightly more positive about their own finances. Expectations for the economy fell three points to minus 35.",
+        "Neil Bellamy said shoppers were \"weighing up every purchase\"."
+      ],
+      "kept": [
+        [
+          "The confidence index stayed at minus 22 in December",
+          "1 of 1 outlet"
+        ],
+        [
+          "Every main measure is lower than a year ago",
+          "1 of 1 outlet"
+        ],
+        [
+          "People feel slightly better about their own finances",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "GfK Consumer Confidence Index"
+      ],
+      "m": [
+        70,
+        92,
+        90
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/downwards-path-of-consumer-confidence-expected-to-continue-into-2027"
+        ]
+      ],
+      "also": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/669fe62fd5be4396b40255fe5e4de4cb-5HjdpdS_2/"
+        ]
+      ],
+      "tags": [
+        "Consumer confidence",
+        "GfK",
+        "UK economy",
+        "Retail"
+      ]
+    },
+    {
+      "id": "b-holmes-motion",
+      "sec": "business",
+      "sub": "Companies",
+      "head": "Elizabeth Holmes asks court to throw out fraud conviction",
+      "say": "The Theranos founder, Elizabeth Holmes, has asked a court to throw out her fraud conviction. Her lawyers say prosecutors hid more than twenty-eight million files, a claim not yet tested.",
+      "stand": "The Theranos founder says prosecutors hid more than 28 million files; the claim has not been tested.",
+      "body": [
+        "Elizabeth Holmes, who founded the blood-testing company Theranos, has asked a US court to cancel her conviction. She filed the motion on Thursday with her former partner, Ramesh \"Sunny\" Balwani.",
+        "Their lawyers say prosecutors concealed more than 28 million files, including patient data and test results. The claim has not been tested in court.",
+        "Holmes was convicted in 2022 on four counts of fraud and conspiracy. Her appeal was rejected in February 2025."
+      ],
+      "spoken": [
+        "Elizabeth Holmes, who founded the blood-testing company Theranos, has asked a US court to cancel her conviction.",
+        "Her lawyers say prosecutors concealed more than 28 million files. The claim has not been tested in court.",
+        "Holmes was convicted in 2022 on four counts of fraud and conspiracy. Her appeal was rejected in February 2025."
+      ],
+      "kept": [
+        [
+          "Elizabeth Holmes wants her conviction cancelled",
+          "1 of 1 outlet"
+        ],
+        [
+          "Her lawyers say 28 million files were concealed",
+          "1 of 1 outlet"
+        ],
+        [
+          "The claim has not been tested in court",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether files were withheld; the court has not ruled"
+      ],
+      "primary": [
+        "Motion in US District Court, California"
+      ],
+      "m": [
+        54,
+        78,
+        50
+      ],
+      "src": [
+        [
+          "abc",
+          "https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Elizabeth Holmes",
+        "Theranos",
+        "Fraud",
+        "Courts"
+      ]
+    },
+    {
+      "id": "s-bepicolombo",
+      "sec": "science",
+      "sub": "Space",
+      "head": "Two spacecraft begin separate orbits of Mercury",
+      "say": "Two spacecraft are now orbiting Mercury separately for the first time. Europe's and Japan's probes split apart on the ninth of December, after a journey of more than eight years.",
+      "stand": "Europe's MPO and Japan's Mio separated on 9 December, eight years after launch.",
+      "body": [
+        "A European and a Japanese spacecraft are now circling Mercury separately. They are the first two to orbit the planet independently of each other. They parted on 9 December, about 8,847km above the surface.",
+        "The BepiColombo mission launched in October 2018. A software fault cut short an engine burn in November, and a final burn on 7 December put it right.",
+        "Both will begin their science work in April 2027."
+      ],
+      "spoken": [
+        "A European and a Japanese spacecraft are now circling Mercury separately. They parted on 9 December, about 8,847km above the surface.",
+        "The BepiColombo mission launched in October 2018.",
+        "Both will begin their science work in April 2027."
+      ],
+      "kept": [
+        [
+          "The two spacecraft separated on 9 December",
+          "1 of 1 outlet"
+        ],
+        [
+          "BepiColombo launched in October 2018",
+          "1 of 1 outlet"
+        ],
+        [
+          "Science work begins in April 2027",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "European Space Agency",
+        "JAXA"
+      ],
+      "m": [
+        66,
+        94,
+        88
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "BepiColombo",
+        "Mercury",
+        "European Space Agency",
+        "JAXA"
+      ]
+    },
+    {
+      "id": "s-iridescent-frog",
+      "sec": "science",
+      "sub": "Biology",
+      "head": "Endangered Australian frog has colour-shifting skin",
+      "say": "Scientists have discovered that an endangered Australian frog has skin that changes colour with the angle you look from. The inside of its thighs can appear blue or green.",
+      "stand": "The inner thighs of the green and golden bell frog look blue or green depending on the angle.",
+      "body": [
+        "Part of the skin of Australia's green and golden bell frog changes colour with the viewing angle, scientists say. The inside of its thighs can look blue or green. The effect had not been recorded in the species before.",
+        "John Gould of the University of Newcastle led the study, published in Austral Ecology. He photographed the same patch of skin from different angles.",
+        "The team thinks the flash of blue may startle predators, but this has not been tested."
+      ],
+      "spoken": [
+        "Part of the skin of Australia's green and golden bell frog changes colour with the viewing angle, scientists say. The inside of its thighs can look blue or green.",
+        "John Gould photographed the same patch of skin from different angles.",
+        "The team thinks the flash of blue may startle predators, but this has not been tested."
+      ],
+      "kept": [
+        [
+          "The frog's inner thighs can look blue or green",
+          "1 of 1 outlet"
+        ],
+        [
+          "The effect had not been recorded in the species before",
+          "1 of 1 outlet"
+        ],
+        [
+          "It may startle predators, but that has not been tested",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in Austral Ecology",
+        "University of Newcastle, Australia"
+      ],
+      "m": [
+        62,
+        88,
+        78
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Frogs",
+        "Australia",
+        "Endangered species",
+        "University of Newcastle"
+      ]
+    },
+    {
+      "id": "s-narwhal-diet",
+      "sec": "science",
+      "sub": "Biology",
+      "head": "Narwhals and seals may be competing for the same food",
+      "say": "Narwhals and seals in Greenland are eating many of the same things, scientists have found. That suggests they could end up competing, though there's no evidence yet of a shortage.",
+      "stand": "Stomach contents of 126 animals from one Greenland fjord show a large overlap in diet.",
+      "body": [
+        "Narwhals share much of their diet with ringed and harp seals in north-west Greenland, a study has found. That suggests they could compete for food.",
+        "Scientists studied the stomach contents of 126 animals caught by Inuit hunters in one fjord in the summers of 2022 to 2024. They found 62 types of prey, and polar cod was the most common.",
+        "Narwhals ate a narrower range than the seals. The study did not measure whether food is running short. Monica Ogawa of Japan's National Institute of Polar Research led the work."
+      ],
+      "spoken": [
+        "Narwhals share much of their diet with ringed and harp seals in north-west Greenland, a study has found. That suggests they could compete for food.",
+        "Scientists studied the stomach contents of 126 animals caught by Inuit hunters in one fjord.",
+        "The study did not measure whether food is running short."
+      ],
+      "kept": [
+        [
+          "Narwhals and some seals eat many of the same things",
+          "1 of 1 outlet"
+        ],
+        [
+          "126 animals from one Greenland fjord were studied",
+          "1 of 1 outlet"
+        ],
+        [
+          "The study did not measure whether food is running short",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in Marine Ecology Progress Series"
+      ],
+      "m": [
+        62,
+        90,
+        76
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Narwhals",
+        "Arctic",
+        "Greenland",
+        "Seals"
+      ]
+    },
+    {
+      "id": "s-nbp-wires",
+      "sec": "science",
+      "sub": "Physics",
+      "head": "Tiny wires that conduct better as they shrink",
+      "say": "Scientists at Stanford have made tiny wires that carry electricity better as they get thinner. Copper does the opposite, so they could one day be useful in computer chips.",
+      "stand": "Copper does the opposite; a Stanford-led team says more work is needed before use in chips.",
+      "body": [
+        "Scientists have made ultra-thin wires that conduct electricity better as they get narrower. Copper, used in computer chips today, does the opposite.",
+        "The wires are made of niobium phosphide. The narrowest were 5 to 6 nanometres wide and about 1.5 nanometres thick. They work at room temperature.",
+        "The Stanford-led study is in Nature. The team says more research is needed before the material could be used in commercial chips."
+      ],
+      "spoken": [
+        "Scientists have made ultra-thin wires that conduct electricity better as they get narrower. Copper, used in computer chips today, does the opposite.",
+        "The wires are made of niobium phosphide and work at room temperature.",
+        "The team says more research is needed before the material could be used in commercial chips."
+      ],
+      "kept": [
+        [
+          "The wires conduct better as they get narrower",
+          "1 of 1 outlet"
+        ],
+        [
+          "They are made of niobium phosphide, not copper",
+          "1 of 1 outlet"
+        ],
+        [
+          "More research is needed before they can be used in chips",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in Nature",
+        "Stanford University"
+      ],
+      "m": [
+        64,
+        92,
+        74
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Semiconductors",
+        "Stanford University",
+        "Materials science",
+        "Niobium phosphide"
+      ]
+    },
+    {
+      "id": "s-hot-transistor",
+      "sec": "science",
+      "sub": "Physics",
+      "head": "Transistor keeps working at 600C",
+      "say": "Researchers in Japan have built a transistor that still works at six hundred degrees Celsius. It's made from silicon carbide, and it worked the first time they tried it.",
+      "stand": "The silicon carbide device was built at Kyoto University; complex circuits are still to come.",
+      "body": [
+        "Researchers at Kyoto University have built a transistor that works at up to 600C. It is made from silicon carbide instead of ordinary silicon.",
+        "They moved the gate, which controls the current, from the top to the bottom. That made the device easier to control and cut unwanted leakage.",
+        "It worked on the first attempt. The team still has to build more complex circuits and packaging that can survive the heat. The study is in APL Electronic Devices."
+      ],
+      "spoken": [
+        "Researchers at Kyoto University have built a transistor that works at up to 600C. It is made from silicon carbide instead of ordinary silicon.",
+        "It worked on the first attempt.",
+        "The team still has to build more complex circuits and packaging that can survive the heat."
+      ],
+      "kept": [
+        [
+          "The transistor works at up to 600C",
+          "1 of 1 outlet"
+        ],
+        [
+          "It is made from silicon carbide",
+          "1 of 1 outlet"
+        ],
+        [
+          "Complex circuits and tougher packaging are still needed",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in APL Electronic Devices",
+        "Kyoto University"
+      ],
+      "m": [
+        62,
+        90,
+        76
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261211205705.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Kyoto University",
+        "Semiconductors",
+        "Silicon carbide",
+        "Japan"
+      ],
+      "fig": [
+        "600C",
+        "heat a new transistor can handle"
+      ]
+    },
+    {
+      "id": "s-robot-skin",
+      "sec": "science",
+      "sub": "Physics",
+      "head": "Soft robot skin glows when it bends, without a battery",
+      "say": "Engineers in South Korea have made a skin for soft robots that glows green wherever it bends or stretches. It doesn't need a battery, but so far it's only been tested in a lab.",
+      "stand": "Fibres in the South Korean design light up when stretched; it has only been tested in a lab.",
+      "body": [
+        "Engineers in South Korea have made a skin for soft robots that glows green where it bends or stretches. It needs no battery.",
+        "The fibres contain zinc sulphide particles, which give off light under pressure. They stretched to more than twice their length and still worked after more than 1,000 cycles.",
+        "Soon Moon Jeong led the work at the research institute DGIST. The team wants to make the light brighter and the fibres tougher."
+      ],
+      "spoken": [
+        "Engineers in South Korea have made a skin for soft robots that glows green where it bends or stretches. It needs no battery.",
+        "The fibres still worked after more than 1,000 cycles of stretching.",
+        "Soon Moon Jeong and the team want to make the light brighter and the fibres tougher."
+      ],
+      "kept": [
+        [
+          "The skin glows green where it bends or stretches",
+          "1 of 1 outlet"
+        ],
+        [
+          "It does not need a battery",
+          "1 of 1 outlet"
+        ],
+        [
+          "It still worked after more than 1,000 stretches",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in Small Structures",
+        "DGIST"
+      ],
+      "m": [
+        60,
+        86,
+        74
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Robotics",
+        "South Korea",
+        "Materials science",
+        "DGIST"
+      ]
+    },
+    {
+      "id": "s-pets-stress",
+      "sec": "science",
+      "sub": "Biology",
+      "head": "Pets lift our mood but may not ease stress, study finds",
+      "say": "Spending time with a cat or dog does put people in a better mood, a Dutch study suggests. But it didn't soften bad feelings at stressful moments, and the results are preliminary.",
+      "stand": "Owners felt better around their cats and dogs, but not less upset during stressful moments.",
+      "body": [
+        "Time with a pet is linked to a better mood, but it does not seem to soften bad feelings at stressful moments, a Dutch study suggests.",
+        "Researchers at the Open University in the Netherlands sent owners 10 phone prompts a day for five days. That gave them nearly 8,000 reports. Cat and dog owners benefited about equally.",
+        "The team calls the results preliminary, and few cat owners took part. The study is in Frontiers in Psychology."
+      ],
+      "spoken": [
+        "Time with a pet is linked to a better mood, but it does not seem to soften bad feelings at stressful moments, a Dutch study suggests.",
+        "Researchers sent owners 10 phone prompts a day for five days. Cat and dog owners benefited about equally.",
+        "The team calls the results preliminary."
+      ],
+      "kept": [
+        [
+          "Time with pets is linked to a better mood",
+          "1 of 1 outlet"
+        ],
+        [
+          "It did not soften bad feelings at stressful moments",
+          "1 of 1 outlet"
+        ],
+        [
+          "The results are preliminary and few cat owners took part",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in Frontiers in Psychology"
+      ],
+      "m": [
+        60,
+        86,
+        62
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Pets",
+        "Psychology",
+        "Dogs",
+        "Cats",
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "s-wind-farm-mud",
+      "sec": "science",
+      "sub": "Physics",
+      "head": "Wind farms are moving mud around the North Sea, study says",
+      "say": "Offshore wind farms may be shifting up to one and a half million tonnes of mud a year around the North Sea. German researchers found this with a computer model, not measurements at sea.",
+      "stand": "A computer model suggests up to 1.5 million tonnes a year is being redistributed.",
+      "body": [
+        "Offshore wind farms are changing where mud settles in the North Sea, a German study says. Up to 1.5 million tonnes, along with the carbon in it, is moved each year.",
+        "Turbines alter the flow of air and water. About 52% of the change is in the German Bight. The amount is expected to grow as more wind farms are built.",
+        "The results come from a computer model, not measurements at sea. The team at Helmholtz-Zentrum Hereon will now look at the effect on carbon storage."
+      ],
+      "spoken": [
+        "Offshore wind farms are changing where mud settles in the North Sea, a German study says. Up to 1.5 million tonnes, along with the carbon in it, is moved each year.",
+        "Turbines alter the flow of air and water.",
+        "The results come from a computer model, not measurements at sea."
+      ],
+      "kept": [
+        [
+          "Wind farms may move 1.5 million tonnes of mud a year",
+          "1 of 1 outlet"
+        ],
+        [
+          "Turbines alter the flow of air and water",
+          "1 of 1 outlet"
+        ],
+        [
+          "The figures come from a computer model",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Effect on how much carbon the seabed stores"
+      ],
+      "primary": [
+        "Study in Communications Earth & Environment",
+        "Helmholtz-Zentrum Hereon"
+      ],
+      "m": [
+        62,
+        90,
+        70
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Wind power",
+        "North Sea",
+        "Oceans",
+        "Germany"
+      ]
+    },
+    {
+      "id": "h-social-care-plan",
+      "sec": "health",
+      "sub": "Services",
+      "head": "Frail people in England to get £400m a year of help at home",
+      "say": "Frail people in England will get more help at home under a four hundred million pound plan. It's meant to keep them out of hospital, but it won't start until April 2028.",
+      "stand": "The scheme starts in April 2028, with another £100m a year promised for hospices.",
+      "body": [
+        "Frail people in England who are at risk of going into hospital will get extra help at home. The £400m-a-year plan is due to start in April 2028.",
+        "It could include medical care at home, help with medicines and a carer who can be reached by phone at any time. Hospices will get an extra £100m a year for five years from 2028.",
+        "The money will come from a higher immigration health charge and savings. Andy Burnham calls it a first step towards a National Care Service."
+      ],
+      "spoken": [
+        "Frail people in England who are at risk of going into hospital will get extra help at home. The £400m-a-year plan is due to start in April 2028.",
+        "Hospices will get an extra £100m a year for five years from 2028.",
+        "Andy Burnham calls it a first step towards a National Care Service."
+      ],
+      "kept": [
+        [
+          "Frail people will get extra help at home from April 2028",
+          "1 of 1 outlet"
+        ],
+        [
+          "The plan will cost £400m a year",
+          "1 of 1 outlet"
+        ],
+        [
+          "Hospices will get an extra £100m a year for five years",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "UK government"
+      ],
+      "m": [
+        68,
+        86,
+        64
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/frail-home-elderly-social-care-casey-review-national-care-service-5HjdpdP_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Social care",
+        "Andy Burnham",
+        "Hospices",
+        "Yvette Cooper",
+        "NHS"
+      ],
+      "fig": [
+        "£400m",
+        "a year for care at home"
+      ]
+    },
+    {
+      "id": "h-anthrax-kenya",
+      "sec": "health",
+      "sub": "Public health",
+      "head": "Five dead in Kenya after eating hippo meat with anthrax",
+      "say": "Five people have died on the coast of Kenya after eating hippo meat that was contaminated with anthrax. Twenty-three more are in hospital, and many others are being monitored.",
+      "stand": "Another 23 people are in hospital and more than 1,000 may have eaten the meat, officials say.",
+      "body": [
+        "Five people have died in Kilifi County in Kenya after eating hippo meat contaminated with anthrax. Another 23 have been taken to hospital, officials said this week.",
+        "A further 156 people are reported to have symptoms and are being monitored. Health official Peter Mwarogo said more than 1,000 are believed to have eaten the meat. Lab tests confirmed anthrax.",
+        "Villagers found the dead hippos by the Sabaki River on 1 December. Anthrax can be treated with antibiotics, and early care matters."
+      ],
+      "spoken": [
+        "Five people have died in Kilifi County in Kenya after eating hippo meat contaminated with anthrax. Another 23 have been taken to hospital.",
+        "Peter Mwarogo said more than 1,000 are believed to have eaten the meat. Lab tests confirmed anthrax.",
+        "Anthrax can be treated with antibiotics, and early care matters."
+      ],
+      "kept": [
+        [
+          "Five people have died and 23 are in hospital",
+          "1 of 1 outlet"
+        ],
+        [
+          "More than 1,000 people may have eaten the meat",
+          "1 of 1 outlet"
+        ],
+        [
+          "Lab tests confirmed anthrax",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "How many people are ill: 156 are reported to have symptoms, but this is not confirmed"
+      ],
+      "primary": [
+        "Kilifi County health department"
+      ],
+      "m": [
+        76,
+        82,
+        54
+      ],
+      "src": [
+        [
+          "cbs",
+          "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/"
+        ]
+      ],
+      "also": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya"
+        ],
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/kenya-anthrax-hippo-dead-5HjdpYN_2/"
+        ]
+      ],
+      "tags": [
+        "Anthrax",
+        "Kenya",
+        "Public health",
+        "Hippos"
+      ]
+    },
+    {
+      "id": "h-sulis-flies",
+      "sec": "health",
+      "sub": "Services",
+      "head": "Hospital near Bath halts operations after flies found in theatres",
+      "say": "A hospital near Bath has closed operating theatres after flies were found in several of them. Up to eight operations a day are being cancelled at the Sulis Hospital.",
+      "stand": "Up to eight operations a day are being cancelled at the Sulis Hospital.",
+      "body": [
+        "The Sulis Hospital near Bath has temporarily closed operating theatres after flies were found in several of them. It is cancelling up to eight operations a day.",
+        "The theatres are in a £24m orthopaedic centre that opened in May 2025. It does hip and knee replacements and treats NHS and private patients.",
+        "The hospital apologised and said it was contacting people whose operations had to be moved. Other patients should attend as planned. No reopening date was given."
+      ],
+      "spoken": [
+        "The Sulis Hospital near Bath has temporarily closed operating theatres after flies were found in several of them. It is cancelling up to eight operations a day.",
+        "The theatres are in a £24m orthopaedic centre that opened in May 2025.",
+        "The hospital apologised. Patients who have not been contacted should attend as planned."
+      ],
+      "kept": [
+        [
+          "Flies were found in several operating theatres",
+          "1 of 1 outlet"
+        ],
+        [
+          "Up to eight operations a day are being cancelled",
+          "1 of 1 outlet"
+        ],
+        [
+          "Patients should attend unless they are told otherwise",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "When the theatres will reopen"
+      ],
+      "primary": [
+        "Sulis Hospital"
+      ],
+      "m": [
+        66,
+        82,
+        60
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/westcountry/2026-12-17/hospital-cancels-operations-after-flies-found-in-theatres"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Sulis Hospital",
+        "Bath",
+        "NHS",
+        "Hospitals"
+      ]
+    },
+    {
+      "id": "h-tonsil-plastics",
+      "sec": "health",
+      "sub": "Research",
+      "head": "Microplastics found in all 30 children's tonsils tested",
+      "say": "Scientists in California tested tonsils removed from thirty children, and found microplastics in every one. It isn't known whether the particles do any harm.",
+      "stand": "Stanford researchers say it is not yet known whether the particles harm children.",
+      "body": [
+        "Microplastics were found in every one of 30 children's tonsils tested at Stanford. The tonsils had been removed in surgery.",
+        "PET, used in food and drink containers, was in 97% of samples. Polyethylene, used in bags and bottles, was in 83%. In lab-grown tonsils, the particles spread through most of the tissue within 14 days.",
+        "The researchers say harm to children has not been shown. The study is in npj Emerging Contaminants."
+      ],
+      "spoken": [
+        "Microplastics were found in every one of 30 children's tonsils tested at Stanford. The tonsils had been removed in surgery.",
+        "PET, used in food and drink containers, was in 97% of samples.",
+        "The researchers say harm to children has not been shown."
+      ],
+      "kept": [
+        [
+          "All 30 tonsil samples contained microplastics",
+          "1 of 1 outlet"
+        ],
+        [
+          "Plastic used in food containers was in 97% of them",
+          "1 of 1 outlet"
+        ],
+        [
+          "Harm to children has not been shown",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Long-term effect on health"
+      ],
+      "primary": [
+        "Study in npj Emerging Contaminants",
+        "Stanford researchers"
+      ],
+      "m": [
+        64,
+        90,
+        66
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/what-childrens-tonsils-can-reveal-about-microplastic-exposure"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Microplastics",
+        "Children",
+        "Stanford University",
+        "Plastic pollution"
+      ]
+    },
+    {
+      "id": "h-antibiotics-ibs",
+      "sec": "health",
+      "sub": "Research",
+      "head": "Repeated antibiotics in childhood linked to IBS by age 24",
+      "say": "Young people who had repeated courses of antibiotics were more likely to have irritable bowel syndrome by the age of twenty-four. The Swedish study can't show that the drugs caused it.",
+      "stand": "A study of 2,853 people in Sweden found a link, but cannot show that the drugs were the cause.",
+      "body": [
+        "People who were prescribed antibiotics from childhood had higher odds of irritable bowel syndrome by the age of 24, a Swedish study has found. The more prescriptions they had, the higher the odds.",
+        "Researchers followed 2,853 people, and 10% had IBS. The odds were 1.5 times higher after any antibiotics and 1.7 times higher after six or more prescriptions.",
+        "Lead author Jessica Sjölund said the study does not show that antibiotics cause IBS."
+      ],
+      "spoken": [
+        "People who were prescribed antibiotics from childhood had higher odds of irritable bowel syndrome by the age of 24, a Swedish study has found.",
+        "The odds were 1.5 times higher after any antibiotics and 1.7 times higher after six or more prescriptions.",
+        "Jessica Sjölund said the study does not show that antibiotics cause IBS."
+      ],
+      "kept": [
+        [
+          "The odds of IBS were 1.5 times higher after antibiotics",
+          "1 of 1 outlet"
+        ],
+        [
+          "More prescriptions were linked to higher odds",
+          "1 of 1 outlet"
+        ],
+        [
+          "The study does not show that antibiotics cause IBS",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study presented at UEG Week 2026"
+      ],
+      "m": [
+        62,
+        84,
+        64
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Antibiotics",
+        "IBS",
+        "Sweden",
+        "Gut health"
+      ]
+    },
+    {
+      "id": "h-bp-variability",
+      "sec": "health",
+      "sub": "Research",
+      "head": "Swings in blood pressure linked to higher risk of death",
+      "say": "People whose blood pressure swings up and down have a higher risk of dying, a study suggests. It looked at almost fifty-eight thousand people, but can't prove one causes the other.",
+      "stand": "The risk was highest in people who also had type 2 diabetes, a study of UK volunteers suggests.",
+      "body": [
+        "People whose blood pressure varies more between visits have a higher risk of death, a study suggests. It looked at 57,611 volunteers in the UK Biobank, followed for about five years.",
+        "People with type 2 diabetes and big swings had 2.8 times the risk of those with normal blood sugar and steady readings. There was no clear link to dementia.",
+        "The study cannot show cause and effect. Fariba Ahmadizar, who led it in Amsterdam, said more research was needed before doctors used it routinely."
+      ],
+      "spoken": [
+        "People whose blood pressure varies more between visits have a higher risk of death, a study suggests. It looked at 57,611 volunteers.",
+        "People with type 2 diabetes and big swings had 2.8 times the risk of those with normal blood sugar and steady readings.",
+        "The study cannot show cause and effect."
+      ],
+      "kept": [
+        [
+          "Bigger swings in blood pressure were linked to more deaths",
+          "1 of 1 outlet"
+        ],
+        [
+          "The risk was 2.8 times higher with type 2 diabetes",
+          "1 of 1 outlet"
+        ],
+        [
+          "The study cannot show cause and effect",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "UK Biobank data",
+        "Study presented at the EASD meeting"
+      ],
+      "m": [
+        64,
+        86,
+        68
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Blood pressure",
+        "Diabetes",
+        "UK Biobank",
+        "Heart disease"
+      ]
+    },
+    {
+      "id": "h-vitamin-b3-naxd",
+      "sec": "health",
+      "sub": "Research",
+      "head": "Vitamin B3 may help children with rare deadly disease",
+      "say": "High doses of vitamin B three may protect children with a rare and often deadly genetic disease. Four children who were treated survived, but the study is very small.",
+      "stand": "Four treated children survived illnesses that could have been fatal, but the study is very small.",
+      "body": [
+        "High doses of vitamin B3 may help children with NAXD deficiency, a rare genetic disease that is often fatal. Four children who were treated survived fevers and infections that could have killed them.",
+        "The study covered nine children. It was led by the Murdoch Children's Research Institute in Australia and a centre in Luxembourg.",
+        "Nicole Van Bergen, one of the authors, said more research was needed on long-term use. There was no comparison group."
+      ],
+      "spoken": [
+        "High doses of vitamin B3 may help children with NAXD deficiency, a rare genetic disease that is often fatal. Four children who were treated survived fevers and infections that could have killed them.",
+        "The study covered nine children.",
+        "Nicole Van Bergen said more research was needed on long-term use."
+      ],
+      "kept": [
+        [
+          "Four treated children survived dangerous illnesses",
+          "1 of 1 outlet"
+        ],
+        [
+          "The disease, NAXD deficiency, is rare and often fatal",
+          "1 of 1 outlet"
+        ],
+        [
+          "Only nine children were studied",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in the Journal of Inherited Metabolic Disease"
+      ],
+      "m": [
+        60,
+        88,
+        62
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261215075914.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Vitamin B3",
+        "Rare diseases",
+        "Children",
+        "Genetics"
+      ]
+    },
+    {
+      "id": "h-high-fat-inflammation",
+      "sec": "health",
+      "sub": "Research",
+      "head": "A few days of fatty food worsened inflammation in mice",
+      "say": "Four days of fatty food were enough to make inflammation worse in mice, researchers in California say. It isn't clear that the same thing would happen in people.",
+      "stand": "The effect lasted for weeks, but it is not clear that the same would happen in people.",
+      "body": [
+        "Four days of high-fat food made skin inflammation in mice of normal weight as bad as in obese mice. Researchers at the University of California, San Francisco, reported the finding in Nature.",
+        "The effect seemed to last. Weeks later, the mice had an unusually strong reaction when exposed again. Obese mice moved to ordinary food for four days had milder reactions.",
+        "The work was only in mice. One of the authors said their diet does not match neatly to how people eat."
+      ],
+      "spoken": [
+        "Four days of high-fat food made skin inflammation in mice of normal weight as bad as in obese mice.",
+        "Weeks later, the mice had an unusually strong reaction when exposed again.",
+        "The work was only in mice. One of the authors said their diet does not match neatly to how people eat."
+      ],
+      "kept": [
+        [
+          "Four days of high-fat food made inflammation worse in mice",
+          "1 of 1 outlet"
+        ],
+        [
+          "The effect could still be seen weeks later",
+          "1 of 1 outlet"
+        ],
+        [
+          "The study has not been repeated in people",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Study in Nature",
+        "University of California, San Francisco"
+      ],
+      "m": [
+        62,
+        90,
+        68
+      ],
+      "src": [
+        [
+          "sciencedaily",
+          "https://www.sciencedaily.com/releases/2026/12/261215075919.htm"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Diet",
+        "Inflammation",
+        "Nutrition",
+        "Medical research"
+      ]
+    },
+    {
+      "id": "c-peru-mudslide",
+      "sec": "climate",
+      "sub": "Nature",
+      "head": "Mudslide in Peruvian Andes kills 21",
+      "say": "At least twenty-one people have been killed by a mudslide in the Andes in Peru. Eleven are still missing in the city of Huancavelica, where a water channel broke after days of rain.",
+      "stand": "Eleven people are still missing in Huancavelica after days of heavy rain.",
+      "body": [
+        "A mudslide in the Peruvian city of Huancavelica has killed at least 21 people. Another 11 are missing, the deputy defence minister said on Friday. It struck on Wednesday night.",
+        "Officials say a water channel broke after several days of heavy rain and hail. About 40 houses were destroyed and about 350 people have moved to shelters.",
+        "Peru is under a nationwide state of emergency over El Niño. Officials have not said whether it played a part. A report in 2018 had warned of a very high landslide risk."
+      ],
+      "spoken": [
+        "A mudslide in the Peruvian city of Huancavelica has killed at least 21 people. Another 11 are missing.",
+        "Officials say a water channel broke after several days of heavy rain and hail. About 40 houses were destroyed.",
+        "A report in 2018 had warned of a very high landslide risk."
+      ],
+      "kept": [
+        [
+          "At least 21 people have died and 11 are missing",
+          "1 of 1 outlet"
+        ],
+        [
+          "A water channel broke after days of heavy rain",
+          "1 of 1 outlet"
+        ],
+        [
+          "About 40 houses were destroyed",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether El Niño played a part"
+      ],
+      "primary": [
+        "Peruvian defence ministry"
+      ],
+      "m": [
+        76,
+        86,
+        46
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+        ]
+      ],
+      "also": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes"
+        ]
+      ],
+      "tags": [
+        "Peru",
+        "Landslides",
+        "El Niño",
+        "Extreme weather"
+      ],
+      "fig": [
+        "21",
+        "people killed by a mudslide in Peru"
+      ]
+    },
+    {
+      "id": "c-uk-forest-finance",
+      "sec": "climate",
+      "sub": "Policy",
+      "head": "UK fell £170m short of pledge on forests, figures show",
+      "say": "Britain fell about a hundred and seventy million pounds short of its promise to protect the world's forests, Carbon Brief has found. Ministers had told Parliament the target was exceeded.",
+      "stand": "Ministers had told a parliamentary committee the target was met and exceeded.",
+      "body": [
+        "The UK missed its pledge to spend £1.5bn on protecting forests overseas, according to figures obtained by Carbon Brief. The five-year total was about £1.3bn, nearly £170m short.",
+        "Ministers told a parliamentary committee in May that forest and nature targets had been met and exceeded. A later government answer appeared to accept that the forest goal was missed.",
+        "The wider nature pledge of £3bn does appear to have been met, at about £3.3bn. The government says it is leading action on climate and nature."
+      ],
+      "spoken": [
+        "The UK missed its pledge to spend £1.5bn on protecting forests overseas, according to figures obtained by Carbon Brief. The total was nearly £170m short.",
+        "Ministers told a parliamentary committee in May that forest and nature targets had been met and exceeded.",
+        "The government says it is leading action on climate and nature."
+      ],
+      "kept": [
+        [
+          "The UK spent nearly £170m less than it pledged on forests",
+          "1 of 1 outlet"
+        ],
+        [
+          "Ministers had said the target was met and exceeded",
+          "1 of 1 outlet"
+        ],
+        [
+          "The wider nature pledge does appear to have been met",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Figures released under freedom of information law"
+      ],
+      "m": [
+        68,
+        90,
+        74
+      ],
+      "src": [
+        [
+          "carbonbrief",
+          "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Forests",
+        "Climate finance",
+        "UK government",
+        "Foreign aid"
+      ]
+    },
+    {
+      "id": "c-uk-plan-energy",
+      "sec": "climate",
+      "sub": "Energy",
+      "head": "Burnham's plan promises cheaper energy and nine reservoirs",
+      "say": "Andy Burnham's ten-year plan aims to bring energy costs into line with Europe by 2036. It also promises nine new reservoirs, though one campaign group says there's little new on nature.",
+      "stand": "The 10-year plan aims to match European energy costs by 2036; critics say there is little new on nature.",
+      "body": [
+        "The UK government's 10-year plan aims to bring energy costs into line with Europe by the end of 2036. It says Great British Energy will become a major owner of renewable projects.",
+        "It also commits to nine new reservoirs after a severe drought. Ministers want to cut the upfront cost of heat pumps by 20% within 18 months.",
+        "Carbon Brief, which analysed the plan, says Andy Burnham did not mention climate change in his launch speech. The countryside charity CPRE said it had no significant new nature or climate policies."
+      ],
+      "spoken": [
+        "The UK government's 10-year plan aims to bring energy costs into line with Europe by the end of 2036.",
+        "It also commits to nine new reservoirs after a severe drought. Ministers want to cut the upfront cost of heat pumps by 20% within 18 months.",
+        "The charity CPRE said it had no significant new nature or climate policies."
+      ],
+      "kept": [
+        [
+          "Energy costs are to match Europe's by the end of 2036",
+          "1 of 1 outlet"
+        ],
+        [
+          "Nine new reservoirs are planned",
+          "1 of 1 outlet"
+        ],
+        [
+          "A charity says there is little new on nature or climate",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Government's 10-year plan"
+      ],
+      "m": [
+        68,
+        90,
+        62
+      ],
+      "src": [
+        [
+          "carbonbrief",
+          "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Energy bills",
+        "Andy Burnham",
+        "Great British Energy",
+        "Water",
+        "Heat pumps"
+      ]
+    },
+    {
+      "id": "c-china-corsia",
+      "sec": "climate",
+      "sub": "Policy",
+      "head": "China to join global scheme to offset flight emissions",
+      "say": "China says it will join a United Nations scheme that offsets the growth in emissions from international flights. It's signing up from 2027 to 2029, and what happens after that is open.",
+      "stand": "It will take part from 2027 to 2029, but whether it stays after that depends on talks.",
+      "body": [
+        "China will join Corsia, the UN scheme for offsetting the growth in emissions from international flights. Its aviation regulator says it will take part from 2027 to 2029.",
+        "The compulsory phase runs until 2035, and China says staying on depends on further talks. Its airlines may only use offsets approved by the Chinese government.",
+        "Brazil, India and Russia are also joining from 2027. The airline body IATA says the scheme is likely to cover at least 86% of emissions from international flights."
+      ],
+      "spoken": [
+        "China will join Corsia, the UN scheme for offsetting the growth in emissions from international flights. Its aviation regulator says it will take part from 2027 to 2029.",
+        "China says staying on depends on further talks.",
+        "Brazil, India and Russia are also joining from 2027."
+      ],
+      "kept": [
+        [
+          "China will join the UN flight offset scheme in 2027",
+          "1 of 1 outlet"
+        ],
+        [
+          "It has only committed until 2029",
+          "1 of 1 outlet"
+        ],
+        [
+          "Brazil, India and Russia are joining too",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Which offsets Chinese airlines will be allowed to use"
+      ],
+      "primary": [
+        "Civil Aviation Administration of China",
+        "IATA"
+      ],
+      "m": [
+        66,
+        90,
+        70
+      ],
+      "src": [
+        [
+          "carbonbrief",
+          "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "China",
+        "Aviation",
+        "Carbon emissions",
+        "Carbon offsets"
+      ]
+    },
+    {
+      "id": "c-operation-thunder",
+      "sec": "climate",
+      "sub": "Nature",
+      "head": "Authorities in 139 countries seize 60,000 wildlife items",
+      "say": "Police and customs officers in a hundred and thirty-nine countries have seized more than sixty thousand wildlife items. They included live lions, elephant ivory and antelope horns.",
+      "stand": "Interpol says Operation Thunder led to more than 1,100 suspects being identified.",
+      "body": [
+        "A worldwide operation against wildlife crime has led to 3,300 seizures. More than 60,000 wildlife specimens and products were taken, and over 1,100 suspects were identified.",
+        "Authorities in 139 countries took part in Operation Thunder, coordinated by Interpol and the World Customs Organization. Iraq rescued nine live lions. Mongolia seized 3,260 horns of the saiga antelope.",
+        "More than 2.5 tonnes of bushmeat was also found. Thailand seized 469 sections of elephant ivory."
+      ],
+      "spoken": [
+        "A worldwide operation against wildlife crime has led to 3,300 seizures, and over 1,100 suspects were identified.",
+        "Authorities in 139 countries took part, coordinated by Interpol and the World Customs Organization.",
+        "Iraq rescued nine live lions. Mongolia seized 3,260 horns of the saiga antelope."
+      ],
+      "kept": [
+        [
+          "More than 60,000 wildlife items were seized",
+          "1 of 1 outlet"
+        ],
+        [
+          "Authorities in 139 countries took part",
+          "1 of 1 outlet"
+        ],
+        [
+          "More than 1,100 suspects were identified",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Interpol",
+        "World Customs Organization"
+      ],
+      "m": [
+        66,
+        92,
+        90
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/live-tigers-and-25-tonnes-of-bushmeat-seized-inside-the-biggest-operation-to-tackle-wildli"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Wildlife crime",
+        "Interpol",
+        "Ivory",
+        "Endangered species"
+      ],
+      "fig": [
+        "60,000",
+        "wildlife items seized worldwide"
+      ]
+    },
+    {
+      "id": "c-eu-modernisation-fund",
+      "sec": "climate",
+      "sub": "Energy",
+      "head": "EU climate fund criticised over money for gas and biomass",
+      "say": "A campaign group says more than three hundred million euros from a European climate fund is going to gas and to burning wood. The Commission says all the projects must cut emissions.",
+      "stand": "Bankwatch says €314m is going to such projects; the Commission says all must cut emissions.",
+      "body": [
+        "The European Commission has given €2.72bn from a climate fund to 36 energy projects in 10 countries. The campaign group Bankwatch says €314m of it goes to gas and biomass.",
+        "It counts €194m for heat and power schemes in Poland and nearly €120m for burning forest biomass in the Czech Republic.",
+        "The Commission says projects must cut emissions and avoid serious environmental harm. EU law can treat biomass as renewable. It has proposed ending support for fossil gas from 2031."
+      ],
+      "spoken": [
+        "The European Commission has given €2.72bn from a climate fund to 36 energy projects in 10 countries.",
+        "The campaign group Bankwatch says €314m of it goes to gas and biomass, in Poland and the Czech Republic.",
+        "The Commission says projects must cut emissions and avoid serious environmental harm."
+      ],
+      "kept": [
+        [
+          "36 energy projects will share €2.72bn",
+          "1 of 1 outlet"
+        ],
+        [
+          "Campaigners say €314m goes to gas and biomass",
+          "1 of 1 outlet"
+        ],
+        [
+          "The Commission says all projects must cut emissions",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "European Commission",
+        "Bankwatch Network"
+      ],
+      "m": [
+        62,
+        80,
+        68
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/eu-climate-fund-sends-314-million-to-gas-and-biomass-projects-despite-green-investment-pus"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "European Union",
+        "Gas",
+        "Biomass",
+        "Poland",
+        "Czech Republic"
+      ]
+    },
+    {
+      "id": "c-para-fires",
+      "sec": "climate",
+      "sub": "Nature",
+      "head": "Most of this year's Amazon fire damage is in one state",
+      "say": "About sixty percent of the Amazon land burned this year is in one Brazilian state, Pará. Officials say almost all the fires were started by people, and some are lit again.",
+      "stand": "Officials in Pará say almost all the fires were started by people.",
+      "body": [
+        "The Brazilian state of Pará accounts for about 60% of the Amazon land burned this year. More than 3.4 million hectares have burned there, satellite data shows. That is about 43% above the usual level.",
+        "Márcio Yule, who runs firefighting operations for the environment agency, said almost all the fires were started by people. Some are lit again after being put out.",
+        "About 1,400 federal staff and more than 1,000 volunteers have been sent to fight them. The state declared an emergency in November."
+      ],
+      "spoken": [
+        "The Brazilian state of Pará accounts for about 60% of the Amazon land burned this year. More than 3.4 million hectares have burned there, satellite data shows.",
+        "Márcio Yule said almost all the fires were started by people. Some are lit again after being put out.",
+        "The state declared an emergency in November."
+      ],
+      "kept": [
+        [
+          "Pará has about 60% of the Amazon land burned this year",
+          "1 of 1 outlet"
+        ],
+        [
+          "More than 3.4 million hectares have burned there",
+          "1 of 1 outlet"
+        ],
+        [
+          "An official says people started almost all the fires",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Total burned across Brazil: figures in the report conflict"
+      ],
+      "primary": [
+        "Federal University of Rio de Janeiro satellite data",
+        "Ibama"
+      ],
+      "m": [
+        64,
+        84,
+        60
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/16/amazon-forest-burns-on-in-para-with-most-fires-blamed-on-human-activity"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Amazon rainforest",
+        "Brazil",
+        "Wildfires",
+        "El Niño"
+      ]
+    },
+    {
+      "id": "c-kazakhstan-renewables",
+      "sec": "climate",
+      "sub": "Energy",
+      "head": "Kazakhstan beats its renewable power target",
+      "say": "Kazakhstan now gets eight and a half percent of its energy from renewables, beating its target of seven. French companies are helping, with a giant wind farm due to open in 2029.",
+      "stand": "Renewables reached 8.5% against a target of 7%; a TotalEnergies wind farm is due in 2029.",
+      "body": [
+        "Renewables now make up 8.5% of Kazakhstan's energy balance, above a target of 7%, its energy ministry says. The country has 172 renewable sites and wants to be carbon neutral by 2060.",
+        "French companies are involved in the shift. TotalEnergies is building a €1.1bn wind farm at Mirny, due to start work in 2029.",
+        "The ecology ministry says methane emissions have fallen 42.6% since the 1990s. Oil and gas still cause almost half of them."
+      ],
+      "spoken": [
+        "Renewables now make up 8.5% of Kazakhstan's energy balance, above a target of 7%, its energy ministry says. The country wants to be carbon neutral by 2060.",
+        "TotalEnergies is building a €1.1bn wind farm at Mirny, due to start work in 2029."
+      ],
+      "kept": [
+        [
+          "Renewables have reached 8.5%, above a 7% target",
+          "1 of 1 outlet"
+        ],
+        [
+          "A €1.1bn TotalEnergies wind farm is due in 2029",
+          "1 of 1 outlet"
+        ],
+        [
+          "Kazakhstan wants to be carbon neutral by 2060",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Kazakh energy ministry",
+        "Kazakh ecology ministry"
+      ],
+      "m": [
+        58,
+        80,
+        74
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/how-france-is-helping-kazakhstan-to-kick-its-fossil-fuel-addiction-for-good"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Kazakhstan",
+        "Renewable energy",
+        "Wind power",
+        "TotalEnergies",
+        "France"
+      ]
+    },
+    {
+      "id": "t-state-dept-offline",
+      "sec": "tech",
+      "sub": "Security",
+      "head": "US State Department takes systems offline after suspected hack",
+      "say": "The US State Department has taken some of its computer systems offline after a suspected breach. Several other American agencies have also reportedly been targeted, including NASA.",
+      "stand": "An internal memo described a \"potential security incident\"; a hack has not been confirmed.",
+      "body": [
+        "The US State Department has taken some systems offline because of a \"potential security incident\", according to an internal memo reported by Reuters. It was looking into a suspected breach on Thursday.",
+        "It has not confirmed a hack. It is the second reported breach there in two weeks. The Justice Department said on Wednesday that it had been hit too.",
+        "The breaches are linked to a flaw in Microsoft web server software, made public on 9 December. Britain's cyber security agency has told firms to act at once."
+      ],
+      "spoken": [
+        "The US State Department has taken some systems offline because of a \"potential security incident\", according to an internal memo reported by Reuters. It has not confirmed a hack.",
+        "The Justice Department said on Wednesday that it had been hit too.",
+        "The breaches are linked to a flaw in Microsoft web server software, made public on 9 December."
+      ],
+      "kept": [
+        [
+          "The State Department has taken some systems offline",
+          "1 of 1 outlet"
+        ],
+        [
+          "It has not confirmed that it was hacked",
+          "1 of 1 outlet"
+        ],
+        [
+          "Breaches are linked to a flaw in Microsoft software",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether data was taken and who was responsible"
+      ],
+      "primary": [
+        "State Department memo, reported by Reuters",
+        "UK National Cyber Security Centre"
+      ],
+      "m": [
+        62,
+        66,
+        40
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/us-state-department-moves-services-offline-secutity-breach-5HjdpdT_2/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Cyberattacks",
+        "US State Department",
+        "Microsoft",
+        "NASA"
+      ]
+    },
+    {
+      "id": "t-orlen-cyberattack",
+      "sec": "tech",
+      "sub": "Security",
+      "head": "Cyberattack disrupts Polish oil giant in three countries",
+      "say": "A cyberattack on the Polish oil company Orlen has caused problems in three countries. All thirty of its petrol stations in Lithuania were shut as a precaution, but refineries are running.",
+      "stand": "Orlen shut its Lithuanian petrol stations as a precaution; Poland says refineries are working normally.",
+      "body": [
+        "The Polish oil company Orlen was hit by a major cyberattack on Thursday. It caused disruption in Poland, Lithuania and the Czech Republic.",
+        "All 30 of its petrol stations in Lithuania were closed as a precaution. Orlen stopped trading gas on the Polish exchange, and some card payments may be affected.",
+        "Poland's government called the situation serious but said refineries were working normally. Donald Tusk held an emergency meeting."
+      ],
+      "spoken": [
+        "The Polish oil company Orlen was hit by a major cyberattack on Thursday. It caused disruption in Poland, Lithuania and the Czech Republic.",
+        "All 30 of its petrol stations in Lithuania were closed as a precaution.",
+        "Poland's government called the situation serious but said refineries were working normally."
+      ],
+      "kept": [
+        [
+          "Orlen was hit by a major cyberattack on Thursday",
+          "1 of 1 outlet"
+        ],
+        [
+          "All 30 of its petrol stations in Lithuania were closed",
+          "1 of 1 outlet"
+        ],
+        [
+          "Poland says its refineries are working normally",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "A Russian group was \"probably\" behind it",
+          "Unnamed source; not confirmed by Orlen or the government"
+        ]
+      ],
+      "open": [
+        "Who carried out the attack"
+      ],
+      "primary": [
+        "Polish government",
+        "Orlen"
+      ],
+      "m": [
+        70,
+        86,
+        42
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Cyberattacks",
+        "Orlen",
+        "Poland",
+        "Lithuania",
+        "Donald Tusk"
+      ]
+    },
+    {
+      "id": "t-microsoft-encryption",
+      "sec": "tech",
+      "sub": "Security",
+      "head": "Microsoft warns AI could soon crack encryption",
+      "say": "Microsoft says the world urgently needs stronger encryption, because AI could soon crack today's. It has brought its own deadline for upgrading forward by two years, to the end of 2027.",
+      "stand": "The company has brought forward its own upgrade deadline from 2029 to the end of 2027.",
+      "body": [
+        "Encryption that protects the world's data needs an urgent upgrade, a senior Microsoft executive has told ABC News. Mark Russinovich said AI could soon find ways to break it.",
+        "Microsoft has moved its own deadline for upgrading from 2029 to the end of 2027. It will add new methods, built to resist quantum computers, to the existing ones.",
+        "Russinovich said there was no reason for immediate alarm. He said the job falls to companies and governments, not individuals. Australia wants older encryption phased out by 2030."
+      ],
+      "spoken": [
+        "Encryption that protects the world's data needs an urgent upgrade, according to Mark Russinovich of Microsoft. He said AI could soon find ways to break it.",
+        "Microsoft has moved its own deadline for upgrading from 2029 to the end of 2027.",
+        "Russinovich said there was no reason for immediate alarm. He said the job falls to companies and governments, not individuals."
+      ],
+      "kept": [
+        [
+          "Microsoft says AI could soon break today's encryption",
+          "1 of 1 outlet"
+        ],
+        [
+          "It has moved its upgrade deadline to the end of 2027",
+          "1 of 1 outlet"
+        ],
+        [
+          "It says there is no reason for immediate alarm",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "The alternative is \"catastrophic\"",
+          "Executive's prediction"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "Microsoft executive Mark Russinovich"
+      ],
+      "m": [
+        58,
+        74,
+        58
+      ],
+      "src": [
+        [
+          "abc",
+          "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Microsoft",
+        "Encryption",
+        "Artificial intelligence",
+        "Cyber security"
+      ]
+    },
+    {
+      "id": "t-brick-chips",
+      "sec": "tech",
+      "sub": "Devices",
+      "head": "US plans rule to switch off chips smuggled into China",
+      "say": "America is planning a rule to make chip companies track where their most advanced products are. If a chip turned up in China, the software would switch it off. It isn't written yet.",
+      "stand": "Chipmakers would have to track where restricted chips are; the rule has not been written yet.",
+      "body": [
+        "US Commerce Secretary Howard Lutnick says chipmakers will soon have to track where their most advanced chips are. If one entered China, its software would disable it.",
+        "He told a Senate hearing on Thursday that the rule could appear within a month. It would cover chip companies in general, not just Nvidia.",
+        "The rule has not been finished. Nvidia said last month that it would require some cloud companies outside the US to use its own tracking software."
+      ],
+      "spoken": [
+        "Howard Lutnick says chipmakers will soon have to track where their most advanced chips are. If one entered China, its software would disable it.",
+        "He told a Senate hearing on Thursday that the rule could appear within a month.",
+        "It would cover chip companies in general, not just Nvidia."
+      ],
+      "kept": [
+        [
+          "Chipmakers would have to track their most advanced chips",
+          "1 of 1 outlet"
+        ],
+        [
+          "Chips that entered China would be disabled",
+          "1 of 1 outlet"
+        ],
+        [
+          "The rule has not been written yet",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "How the rule would work and when it would start"
+      ],
+      "primary": [
+        "US Commerce Secretary Howard Lutnick"
+      ],
+      "m": [
+        66,
+        80,
+        46
+      ],
+      "src": [
+        [
+          "techcrunch",
+          "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Semiconductors",
+        "Howard Lutnick",
+        "Nvidia",
+        "China"
+      ]
+    },
+    {
+      "id": "t-cybercab-crash",
+      "sec": "tech",
+      "sub": "Devices",
+      "head": "Driverless Tesla Cybercab crashes into barrier in Texas",
+      "say": "A driverless Tesla Cybercab has crashed into a barrier in Texas. Nobody was on board and no one was hurt. Police say it seems to have swerved to avoid another collision.",
+      "stand": "No one was hurt; police say it appears to have swerved to avoid a collision.",
+      "body": [
+        "A driverless Tesla Cybercab hit a barrier in Round Rock, north of Austin in Texas, on Tuesday. It had no passengers and nobody was hurt.",
+        "Police say early findings suggest it swerved to avoid a possible collision. They have asked Tesla for video. The US road safety regulator knows about the crash but has not opened a formal investigation.",
+        "Tesla only began offering rides in Round Rock this month. It did not respond to TechCrunch's request for comment."
+      ],
+      "spoken": [
+        "A driverless Tesla Cybercab hit a barrier in Round Rock, north of Austin in Texas, on Tuesday. It had no passengers and nobody was hurt.",
+        "Police say early findings suggest it swerved to avoid a possible collision. They have asked Tesla for video.",
+        "Tesla only began offering rides in Round Rock this month."
+      ],
+      "kept": [
+        [
+          "The car hit a barrier on Tuesday with nobody on board",
+          "1 of 1 outlet"
+        ],
+        [
+          "Police say it seems to have swerved to avoid a collision",
+          "1 of 1 outlet"
+        ],
+        [
+          "There is no formal federal investigation so far",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Cause of the crash",
+        "Whether rides in Round Rock have been stopped because of it"
+      ],
+      "primary": [
+        "Round Rock police",
+        "US road safety regulator NHTSA"
+      ],
+      "m": [
+        68,
+        84,
+        52
+      ],
+      "src": [
+        [
+          "techcrunch",
+          "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Tesla",
+        "Self-driving cars",
+        "Texas",
+        "Robotaxis"
+      ]
+    },
+    {
+      "id": "t-russia-vpn",
+      "sec": "tech",
+      "sub": "Security",
+      "head": "Russia considers limit on foreign mobile internet use",
+      "say": "Russia is considering a monthly cap on how much foreign internet people can use on their phones. Experts say it would make it more expensive to get round blocks with a VPN.",
+      "stand": "A draft law would cap foreign traffic at 50GB a month; experts say it would make VPNs dearer.",
+      "body": [
+        "Russia is considering a limit of 50GB a month on mobile internet traffic from abroad, with extra charges above that. The proposal is in a draft law.",
+        "The digital ministry says it would keep costs down. Experts say it would make it more expensive to use a VPN, which can get round blocks on websites.",
+        "Fines for advertising on Telegram and YouTube will start on 1 January. Companies could pay up to 500,000 roubles."
+      ],
+      "spoken": [
+        "Russia is considering a limit of 50GB a month on mobile internet traffic from abroad, with extra charges above that.",
+        "The digital ministry says it would keep costs down. Experts say it would make it more expensive to use a VPN.",
+        "Fines for advertising on Telegram and YouTube will start on 1 January."
+      ],
+      "kept": [
+        [
+          "Foreign mobile traffic could be capped at 50GB a month",
+          "1 of 1 outlet"
+        ],
+        [
+          "Experts say it would make VPNs more expensive",
+          "1 of 1 outlet"
+        ],
+        [
+          "Fines for ads on Telegram and YouTube start on 1 January",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether the draft will become law"
+      ],
+      "primary": [
+        "Russian digital ministry",
+        "Federal Antimonopoly Service"
+      ],
+      "m": [
+        62,
+        78,
+        54
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/russia-plans-limit-on-foreign-mobile-traffic-as-vpn-curbs-tighten"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Russia",
+        "VPNs",
+        "Internet freedom",
+        "Telegram",
+        "YouTube"
+      ]
+    },
+    {
+      "id": "t-mistral-models",
+      "sec": "tech",
+      "sub": "AI",
+      "head": "France's Mistral releases two new open AI models",
+      "say": "The French company Mistral has released two new AI models that anyone can download. The smaller one can run on a single Nvidia chip. Most of its claims haven't been independently checked.",
+      "stand": "The smaller one runs on a single Nvidia chip; most performance claims come from the company.",
+      "body": [
+        "The French company Mistral released two AI models on Thursday, called Nano and Flash 5. Both are \"open-weight\", which means others can download and run them.",
+        "Nano can run on a single Nvidia H100 chip. Mistral says Flash 5 matches a recent model from China's DeepSeek but is not as capable as Moonshot's Kimi K3.1.",
+        "Most of the comparisons come from Mistral itself. It also raised €229m in debt this week to expand its data centres in France."
+      ],
+      "spoken": [
+        "The French company Mistral released two AI models on Thursday, called Nano and Flash 5, which others can download and run.",
+        "Nano can run on a single Nvidia H100 chip.",
+        "Most of the comparisons with rivals come from Mistral itself. It also raised €229m in debt this week to expand its data centres in France."
+      ],
+      "kept": [
+        [
+          "Mistral has released two AI models that anyone can run",
+          "1 of 1 outlet"
+        ],
+        [
+          "The smaller one needs only one Nvidia H100 chip",
+          "1 of 1 outlet"
+        ],
+        [
+          "Most performance claims come from the company itself",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "Nano beats a rival \"by a good margin\"",
+          "Company claim, not independently checked"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "Mistral"
+      ],
+      "m": [
+        54,
+        70,
+        74
+      ],
+      "src": [
+        [
+          "techcrunch",
+          "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Mistral",
+        "Artificial intelligence",
+        "France",
+        "DeepSeek",
+        "Nvidia"
+      ]
+    },
+    {
+      "id": "t-mercor-incident",
+      "sec": "tech",
+      "sub": "AI",
+      "head": "AI data firm Mercor says clients paused work after hack",
+      "say": "Mercor, which prepares data to train AI, says a few customers paused some projects after a security incident. It won't say what was taken, but expects most of the work to restart soon.",
+      "stand": "Mercor will not say what data was affected; it expects most projects to resume soon.",
+      "body": [
+        "Mercor, a company that prepares data for training AI, says a few customers paused some projects after a security incident. Its chief executive, Brendan Foody, spoke about it on Thursday.",
+        "He said it affected \"limited parts\" of its systems and was contained within 24 hours. Mercor would not say what data was affected.",
+        "Forbes has reported that Google and Anthropic paused work. Anthropic said it had no evidence that its models or customer data were compromised."
+      ],
+      "spoken": [
+        "Mercor, a company that prepares data for training AI, says a few customers paused some projects after a security incident.",
+        "Brendan Foody said it affected \"limited parts\" of its systems and was contained within 24 hours. Mercor would not say what data was affected.",
+        "Forbes has reported that Google and Anthropic paused work."
+      ],
+      "kept": [
+        [
+          "Some Mercor customers paused projects after an incident",
+          "1 of 1 outlet"
+        ],
+        [
+          "The company says it was contained within 24 hours",
+          "1 of 1 outlet"
+        ],
+        [
+          "It would not say what data was affected",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "Mercor helped Chinese labs copy US models",
+          "Anonymous post, later withdrawn by its author"
+        ]
+      ],
+      "open": [
+        "What data was affected"
+      ],
+      "primary": [
+        "Mercor chief executive Brendan Foody"
+      ],
+      "m": [
+        60,
+        66,
+        48
+      ],
+      "src": [
+        [
+          "techcrunch",
+          "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Mercor",
+        "Artificial intelligence",
+        "Cyberattacks",
+        "Google",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "cu-belgium-forgeries",
+      "sec": "culture",
+      "sub": "Heritage",
+      "head": "Belgium seizes thousands of artworks in forgery investigation",
+      "say": "Police in Belgium have seized about six thousand artworks in an international forgery investigation. Exhibitions of Picasso, Monet and Dalí are thought to have been affected.",
+      "stand": "Exhibitions of Picasso, Monet and Dalí in several countries are thought to have been affected.",
+      "body": [
+        "Investigators in Belgium have seized between 5,500 and 6,500 artworks in an inquiry into an international forgery network. Prosecutors gave details on Friday.",
+        "Exhibitions featuring Picasso, Miró, Dalí, Monet, Chagall and Matisse are thought to be affected. An expert who checked a Picasso show in Brittany said almost all the pieces examined were fakes.",
+        "The inquiry began this year after a tip from Italy. It covers Belgium, France, Italy and Turkey. The main suspect has died."
+      ],
+      "spoken": [
+        "Investigators in Belgium have seized between 5,500 and 6,500 artworks in an inquiry into an international forgery network.",
+        "Exhibitions featuring Picasso, Miró, Dalí, Monet, Chagall and Matisse are thought to be affected.",
+        "An expert who checked a Picasso show in Brittany said almost all the pieces examined were fakes."
+      ],
+      "kept": [
+        [
+          "Between 5,500 and 6,500 artworks have been seized",
+          "1 of 1 outlet"
+        ],
+        [
+          "Picasso, Monet and Dalí shows are thought to be affected",
+          "1 of 1 outlet"
+        ],
+        [
+          "The inquiry covers Belgium, France, Italy and Turkey",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Exact number of works: prosecutors gave a range"
+      ],
+      "primary": [
+        "Liège prosecutors"
+      ],
+      "m": [
+        68,
+        88,
+        60
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/belgium-seizes-up-to-6500-artworks-in-international-forgery-probe"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Art forgery",
+        "Belgium",
+        "Pablo Picasso",
+        "Salvador Dalí",
+        "Claude Monet"
+      ]
+    },
+    {
+      "id": "cu-stan-zelenskyy",
+      "sec": "culture",
+      "sub": "Film & TV",
+      "head": "Sebastian Stan to play Zelenskyy in new film",
+      "say": "Sebastian Stan, who played Donald Trump on screen two years ago, is to play Volodymyr Zelenskyy. The film will follow Ukraine's leader in the first days of Russia's invasion.",
+      "stand": "The actor, who played Donald Trump in 2024, will work again with the director Craig Gillespie.",
+      "body": [
+        "Sebastian Stan will play Volodymyr Zelenskyy in a new film, the Hollywood Reporter has revealed. Stan played Donald Trump in The Apprentice in 2024.",
+        "Craig Gillespie, who made I, Tonya with Stan, will direct. The script is based on a book by the Time journalist Simon Shuster.",
+        "It is expected to follow Zelenskyy in the first days of the Russian invasion, with scenes from his earlier life as an actor. No release date has been given."
+      ],
+      "spoken": [
+        "Sebastian Stan will play Volodymyr Zelenskyy in a new film, the Hollywood Reporter has revealed. Stan played Donald Trump in The Apprentice in 2024.",
+        "Craig Gillespie will direct.",
+        "It is expected to follow Zelenskyy in the first days of the Russian invasion. No release date has been given."
+      ],
+      "kept": [
+        [
+          "Sebastian Stan will play Volodymyr Zelenskyy",
+          "1 of 1 outlet"
+        ],
+        [
+          "Craig Gillespie will direct the film",
+          "1 of 1 outlet"
+        ],
+        [
+          "No release date has been given",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Hollywood Reporter report"
+      ],
+      "m": [
+        64,
+        62,
+        72
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/sebastian-stan-to-play-volodymyr-zelenskyy-in-new-film-biopic-after-portraying-trump-in-20"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Sebastian Stan",
+        "Volodymyr Zelenskyy",
+        "Film",
+        "Craig Gillespie"
+      ]
+    },
+    {
+      "id": "cu-harvey-goldsmith",
+      "sec": "culture",
+      "sub": "Music",
+      "head": "Live Aid promoter Harvey Goldsmith dies at 80",
+      "say": "Harvey Goldsmith, the promoter who helped to stage Live Aid, has died aged eighty. He put on shows for The Who and Led Zeppelin, and was working on a new concert for Ukraine.",
+      "stand": "He also staged shows for The Who, Led Zeppelin and Elton John, and was working on a concert for Ukraine.",
+      "body": [
+        "Harvey Goldsmith, who helped to put on Live Aid in 1985, has died at the age of 80. His publicist said it was unexpected and followed a short illness.",
+        "He began promoting concerts in Brighton in the 1960s. He worked with Elton John, The Who and Led Zeppelin, and was made a CBE in 1996.",
+        "He had been working on Songs of Freedom, a benefit concert for Ukraine. A memorial is planned for next year."
+      ],
+      "spoken": [
+        "Harvey Goldsmith, who helped to put on Live Aid in 1985, has died at the age of 80. His publicist said it was unexpected and followed a short illness.",
+        "He worked with Elton John, The Who and Led Zeppelin.",
+        "He had been working on Songs of Freedom, a benefit concert for Ukraine."
+      ],
+      "kept": [
+        [
+          "Harvey Goldsmith has died aged 80",
+          "1 of 1 outlet"
+        ],
+        [
+          "He helped to put on Live Aid in 1985",
+          "1 of 1 outlet"
+        ],
+        [
+          "He was working on a benefit concert for Ukraine",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Harvey Goldsmith's publicist"
+      ],
+      "m": [
+        78,
+        84,
+        96
+      ],
+      "src": [
+        [
+          "lbc",
+          "https://www.lbc.co.uk/article/llive-aid-promoter-harvey-goldsmith-dies-5HjdpcX_2/"
+        ]
+      ],
+      "also": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/led-zeppelin-singer-robert-plant-pays-tribute-to-true-titan-harvey-goldsmith"
+        ]
+      ],
+      "tags": [
+        "Harvey Goldsmith",
+        "Live Aid",
+        "Led Zeppelin",
+        "Elton John",
+        "Music"
+      ]
+    },
+    {
+      "id": "cu-banksy-newport",
+      "sec": "culture",
+      "sub": "Heritage",
+      "head": "Banksy confirms mural in Newport is his",
+      "say": "Banksy has confirmed that he painted a mural on the side of a phone shop in Newport. It's called The Office Party, and shows a smiling balloon crashing into electricity pylons.",
+      "stand": "The Office Party shows a smiling yellow balloon crashing into electricity pylons.",
+      "body": [
+        "Banksy has confirmed that a mural on a shop in Newport, south Wales, is his. He posted photos on Instagram. It is called The Office Party.",
+        "It shows a smiling yellow balloon crashing into two electricity pylons, with chaos below. It is on the wall of a phone shop on Skinner Street.",
+        "The shop's owner first saw it one morning in November, and a protective frame was added later. Banksy also made a work in Port Talbot in 2018."
+      ],
+      "spoken": [
+        "Banksy has confirmed that a mural on a shop in Newport, south Wales, is his. He posted photos on Instagram. It is called The Office Party.",
+        "It shows a smiling yellow balloon crashing into two electricity pylons, with chaos below.",
+        "The shop's owner first saw it one morning in November."
+      ],
+      "kept": [
+        [
+          "Banksy has confirmed that the Newport mural is his",
+          "1 of 1 outlet"
+        ],
+        [
+          "It shows a balloon crashing into electricity pylons",
+          "1 of 1 outlet"
+        ],
+        [
+          "It is on the wall of a phone shop",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "What it means: Banksy has not explained it"
+      ],
+      "primary": [
+        "Banksy's Instagram account"
+      ],
+      "m": [
+        74,
+        88,
+        92
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/17/british-artist-banksy-claims-new-welsh-mural-titled-the-office-party"
+        ]
+      ],
+      "also": [
+        [
+          "itv",
+          "https://www.itv.com/news/wales/2026-12-16/banksy-unveils-new-mural-in-newport"
+        ]
+      ],
+      "tags": [
+        "Banksy",
+        "Newport",
+        "Street art",
+        "Wales"
+      ]
+    },
+    {
+      "id": "cu-james-taylor-fire",
+      "sec": "culture",
+      "sub": "Music",
+      "head": "James Taylor speaks about fire that destroyed family home",
+      "say": "The singer James Taylor has spoken about the fire that destroyed his family's home in Massachusetts. Nobody was hurt. He thinks it was probably caused by an electrical fault.",
+      "stand": "Nobody was hurt in the blaze in Lenox, Massachusetts, which is not being treated as suspicious.",
+      "body": [
+        "The singer James Taylor has spoken for the first time about a fire that destroyed his family home this month. He said on Instagram that the house in Lenox, Massachusetts, was a \"total loss\".",
+        "He was helping to host a Boston Symphony Orchestra party when he heard. Nobody was hurt, and firefighters took about four and a half hours to control the blaze.",
+        "Officials say it was not suspicious. Taylor said it was most likely an electrical fire. Taylor and his wife bought the property in 2001."
+      ],
+      "spoken": [
+        "James Taylor has spoken for the first time about a fire that destroyed his family home this month. He said the house in Lenox, Massachusetts, was a \"total loss\".",
+        "Nobody was hurt, and officials say it was not suspicious.",
+        "Taylor said it was most likely an electrical fire."
+      ],
+      "kept": [
+        [
+          "James Taylor's home in Massachusetts has been destroyed",
+          "1 of 1 outlet"
+        ],
+        [
+          "Nobody was hurt",
+          "1 of 1 outlet"
+        ],
+        [
+          "Officials say the fire was not suspicious",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Exact cause of the fire"
+      ],
+      "primary": [
+        "James Taylor's Instagram statement",
+        "Massachusetts fire officials"
+      ],
+      "m": [
+        70,
+        86,
+        82
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/james-taylor-speaks-for-first-time-about-fire-that-destroyed-his-familys-massachusetts-home"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "James Taylor",
+        "Massachusetts",
+        "Music"
+      ]
+    },
+    {
+      "id": "cu-avengers-scene",
+      "sec": "culture",
+      "sub": "Film & TV",
+      "head": "Final Avengers: Doomsday scene shown only on big screens",
+      "say": "The very last scene of the new Avengers film is only being shown on certain large screens, Disney has confirmed. Tickets for those cost more, and some fans had already booked.",
+      "stand": "Disney says the last post-credits scene is limited to \"Infinity Vision\" cinemas, where tickets cost more.",
+      "body": [
+        "The final scene after the credits of Avengers: Doomsday is being shown only on some large screens, Disney has confirmed. They carry its \"Infinity Vision\" label and tickets cost more.",
+        "About 5,500 screens worldwide have the label, according to Cosmic Book News. That is roughly 2.5% of all screens.",
+        "Disney made this clear only this week, after some people had already booked standard tickets. All audiences see a tribute to Patrick Stewart, who died in October."
+      ],
+      "spoken": [
+        "The final scene after the credits of Avengers: Doomsday is being shown only on some large screens, Disney has confirmed. Tickets there cost more.",
+        "About 5,500 screens worldwide have the label, according to Cosmic Book News.",
+        "Disney made this clear only this week, after some people had already booked standard tickets."
+      ],
+      "kept": [
+        [
+          "The last scene is shown only on \"Infinity Vision\" screens",
+          "1 of 1 outlet"
+        ],
+        [
+          "Tickets for those screens cost more",
+          "1 of 1 outlet"
+        ],
+        [
+          "Some people had already booked standard tickets",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "The practice is price gouging",
+          "Opinion of the article's author"
+        ]
+      ],
+      "open": [],
+      "primary": [
+        "Disney confirmation, as reported"
+      ],
+      "m": [
+        58,
+        62,
+        76
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/disney-and-marvel-face-further-avengers-doomsday-backlash-over-monetisation-of-post-credit"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Avengers: Doomsday",
+        "Disney",
+        "Marvel",
+        "Cinema"
+      ]
+    },
+    {
+      "id": "cu-fiona-harvey-trial",
+      "sec": "culture",
+      "sub": "Film & TV",
+      "head": "Woman linked to Baby Reindeer to face trial in 2029",
+      "say": "Fiona Harvey, the woman linked to a character in Baby Reindeer, has denied harassing a lawyer. Her trial won't begin until April 2029. She's accused of leaving antisemitic voicemails.",
+      "stand": "Fiona Harvey denies harassing a lawyer with antisemitic voicemails and is on bail.",
+      "body": [
+        "Fiona Harvey, 61, has pleaded not guilty to religiously or racially aggravated harassment of a lawyer. She appeared at Harrow Crown Court on Thursday. A three-day trial was set for 30 April 2029.",
+        "Prosecutors allege that she left several antisemitic voicemails between 3 September and 10 October this year. She is on conditional bail.",
+        "Harvey has been linked to the character Martha in the Netflix series Baby Reindeer. She says Netflix wrongly marketed it as a true story."
+      ],
+      "spoken": [
+        "Fiona Harvey has pleaded not guilty to religiously or racially aggravated harassment of a lawyer. She appeared at Harrow Crown Court on Thursday.",
+        "Prosecutors allege that she left several antisemitic voicemails. A three-day trial was set for 30 April 2029.",
+        "Harvey has been linked to the character Martha in the Netflix series Baby Reindeer."
+      ],
+      "kept": [
+        [
+          "Fiona Harvey denies a harassment charge",
+          "1 of 1 outlet"
+        ],
+        [
+          "Her trial is set for 30 April 2029",
+          "1 of 1 outlet"
+        ],
+        [
+          "She has been linked to a character in Baby Reindeer",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Harrow Crown Court"
+      ],
+      "m": [
+        70,
+        92,
+        84
+      ],
+      "src": [
+        [
+          "itv",
+          "https://www.itv.com/news/2026-12-17/woman-who-inspired-baby-reindeer-will-not-face-harassment-trial-until-2029"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Baby Reindeer",
+        "Netflix",
+        "Fiona Harvey",
+        "Courts"
+      ]
+    },
+    {
+      "id": "cu-gaudi-musical",
+      "sec": "culture",
+      "sub": "Music",
+      "head": "Barcelona musical tells story of Gaudí's childhood",
+      "say": "A new musical in Barcelona tells the story of the architect Antoni Gaudí as a boy. Illness kept him at home. Saturday's performance raises money for a children's hospital.",
+      "stand": "A charity performance on Saturday raises money for a children's hospital.",
+      "body": [
+        "A musical about the childhood of the architect Antoni Gaudí is being staged at the Teatre Poliorama in Barcelona. It is in Catalan and runs until 24 January.",
+        "It shows how joint disease kept him at home as a child, when he spent his time observing nature. Nine performers play up to 18 instruments live.",
+        "Money from the show on Saturday will go to children's care at the Sant Joan de Déu hospital. This year is the centenary of Gaudí's death."
+      ],
+      "spoken": [
+        "A musical about the childhood of the architect Antoni Gaudí is being staged at the Teatre Poliorama in Barcelona. It is in Catalan and runs until 24 January.",
+        "Nine performers play up to 18 instruments live.",
+        "Money from the show on Saturday will go to children's care at the Sant Joan de Déu hospital."
+      ],
+      "kept": [
+        [
+          "The show tells the story of Antoni Gaudí as a child",
+          "1 of 1 outlet"
+        ],
+        [
+          "It runs in Barcelona until 24 January",
+          "1 of 1 outlet"
+        ],
+        [
+          "Saturday's show raises money for a children's hospital",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Trílope and Casa Batlló, the producers"
+      ],
+      "m": [
+        62,
+        76,
+        92
+      ],
+      "src": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/awakening-of-a-genius-new-spanish-musical-portrays-gaudis-young-life-for-charity"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Antoni Gaudí",
+        "Barcelona",
+        "Musicals",
+        "Theatre"
+      ]
+    },
+    {
+      "id": "sp-netflix-world-cup",
+      "sec": "sport",
+      "sub": "Football",
+      "head": "Netflix wins US rights to 2030 and 2034 World Cups",
+      "say": "Netflix will show the next two men's World Cups in the United States, in 2030 and 2034. Fox, which loses the rights, says putting football behind a paywall will hurt the game there.",
+      "stand": "Every match will be on all Netflix plans; Fox says a paywall will make football less accessible.",
+      "body": [
+        "Netflix has won the US rights to the men's World Cups in 2030 and 2034, Fifa said on Thursday. The deal is reportedly worth up to $4bn.",
+        "All 104 matches in each tournament will be available on every Netflix plan. It covers English and Spanish, taking over from Fox and Telemundo.",
+        "Fifa president Gianni Infantino called it a \"landmark agreement\". Fox said it was disappointed and that a paywall would make the event less accessible."
+      ],
+      "spoken": [
+        "Netflix has won the US rights to the men's World Cups in 2030 and 2034, Fifa said on Thursday. The deal is reportedly worth up to $4bn.",
+        "All 104 matches in each tournament will be available on every Netflix plan.",
+        "Fox said it was disappointed and that a paywall would make the event less accessible."
+      ],
+      "kept": [
+        [
+          "Netflix will show the 2030 and 2034 World Cups in the US",
+          "1 of 1 outlet"
+        ],
+        [
+          "The deal is reportedly worth up to $4bn",
+          "1 of 1 outlet"
+        ],
+        [
+          "Fox, which loses out, has criticised the paywall",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Price: the $4bn figure is reported, not confirmed"
+      ],
+      "primary": [
+        "Fifa",
+        "Netflix"
+      ],
+      "m": [
+        78,
+        90,
+        92
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox"
+        ]
+      ],
+      "also": [
+        [
+          "euronews",
+          "https://www.euronews.com/2026/12/18/netflix-lands-us-broadcast-rights-for-2030-and-2034-mens-football-world-cups"
+        ]
+      ],
+      "tags": [
+        "Netflix",
+        "World Cup 2030",
+        "Fifa",
+        "Gianni Infantino"
+      ]
+    },
+    {
+      "id": "sp-hull-regulator",
+      "sec": "sport",
+      "sub": "Football",
+      "head": "Hull City under investigation by football regulator",
+      "say": "The new football regulator is investigating Hull City. It wants to know if the Premier League club broke the rules on using its stadium as security for loans. Hull say they'll cooperate.",
+      "stand": "The case is about using the stadium as loan security; a points deduction is not possible.",
+      "body": [
+        "The Independent Football Regulator is investigating Hull City. It suspects the Premier League club may not have told it about plans to use its stadium as security for a loan.",
+        "Clubs must notify the regulator when there is a reasonable chance of that happening. It could issue a reprimand or a fine, but cannot deduct points.",
+        "Hull said they were cooperating and looked forward to a quick resolution. They are sixth in the table after 15 games, having been promoted last season."
+      ],
+      "spoken": [
+        "The Independent Football Regulator is investigating Hull City. It suspects the Premier League club may not have told it about plans to use its stadium as security for a loan.",
+        "It could issue a reprimand or a fine, but cannot deduct points.",
+        "Hull said they were cooperating. They are sixth in the table after 15 games."
+      ],
+      "kept": [
+        [
+          "Hull City are being investigated by the football regulator",
+          "1 of 1 outlet"
+        ],
+        [
+          "It concerns using the stadium as security for loans",
+          "1 of 1 outlet"
+        ],
+        [
+          "The club cannot lose points over the case",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Independent Football Regulator",
+        "Hull City statement"
+      ],
+      "m": [
+        72,
+        94,
+        66
+      ],
+      "src": [
+        [
+          "skysports",
+          "https://www.skysports.com/football/news/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Hull City",
+        "Premier League",
+        "Independent Football Regulator"
+      ]
+    },
+    {
+      "id": "sp-cushing-arsenal",
+      "sec": "sport",
+      "sub": "Football",
+      "head": "Arsenal Women appoint Nick Cushing as head coach",
+      "say": "Arsenal Women have appointed Nick Cushing as head coach on a contract until 2029. They're paying his American club, Denver Summit, eight hundred and fifty thousand pounds.",
+      "stand": "He joins from Denver Summit for a fee of £850,000 and has signed until 2029.",
+      "body": [
+        "Arsenal Women have appointed Nick Cushing as their head coach until 2029. The club agreed to pay an £850,000 release fee to the American side Denver Summit.",
+        "The former Manchester City Women manager succeeds Renee Slegers, who left last month. Assistant Melissa Clarke-Reed has been in charge since.",
+        "Cushing will meet the squad on 2 January. He said he wanted to \"ultimately win trophies\"."
+      ],
+      "spoken": [
+        "Arsenal Women have appointed Nick Cushing as their head coach until 2029. The club agreed to pay an £850,000 release fee to the American side Denver Summit.",
+        "The former Manchester City Women manager succeeds Renee Slegers, who left last month.",
+        "Cushing will meet the squad on 2 January."
+      ],
+      "kept": [
+        [
+          "Nick Cushing has signed as head coach until 2029",
+          "1 of 1 outlet"
+        ],
+        [
+          "Arsenal agreed to pay an £850,000 release fee",
+          "1 of 1 outlet"
+        ],
+        [
+          "He starts work with the squad on 2 January",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Arsenal"
+      ],
+      "m": [
+        72,
+        92,
+        96
+      ],
+      "src": [
+        [
+          "skysports",
+          "https://www.skysports.com/football/news/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Arsenal Women",
+        "Nick Cushing",
+        "Women's football",
+        "Denver Summit"
+      ]
+    },
+    {
+      "id": "sp-cas-morocco",
+      "sec": "sport",
+      "sub": "Football",
+      "head": "Court rejects Morocco's complaint over Afcon judge",
+      "say": "Morocco's football federation has lost its latest fight over the Africa Cup of Nations title. The sports court dismissed its complaint about a judge, so Senegal are still champions.",
+      "stand": "Morocco had accused a judge of contact with a Senegalese official but gave no evidence, the court says.",
+      "body": [
+        "The Court of Arbitration for Sport has dismissed a complaint by Morocco's football federation against one of its judges. Senegal remain the Africa Cup of Nations champions.",
+        "Morocco claimed that Ulrich Haas had been in contact with a Senegalese official before a ruling. The court said the federation gave no evidence, even when asked. Haas denied it.",
+        "Senegal won January's final 1-0. Morocco were later given the title because Senegal's players had walked off, but the court reversed that."
+      ],
+      "spoken": [
+        "The Court of Arbitration for Sport has dismissed a complaint by Morocco's football federation against one of its judges. Senegal remain the Africa Cup of Nations champions.",
+        "Morocco claimed that Ulrich Haas had been in contact with a Senegalese official. The court said the federation gave no evidence. Haas denied it."
+      ],
+      "kept": [
+        [
+          "Morocco's complaint against a judge has been dismissed",
+          "1 of 1 outlet"
+        ],
+        [
+          "The court says no evidence was provided",
+          "1 of 1 outlet"
+        ],
+        [
+          "Senegal remain African champions",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Whether Morocco will appeal to the Swiss Supreme Court"
+      ],
+      "primary": [
+        "Court of Arbitration for Sport"
+      ],
+      "m": [
+        70,
+        92,
+        78
+      ],
+      "src": [
+        [
+          "aj",
+          "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Africa Cup of Nations",
+        "Morocco",
+        "Senegal",
+        "Court of Arbitration for Sport"
+      ]
+    },
+    {
+      "id": "sp-ferrari-search",
+      "sec": "sport",
+      "sub": "Motor racing",
+      "head": "Ferrari say many people want to be their next F1 boss",
+      "say": "Ferrari say they've had lots of approaches from people who want to run their Formula One team. A new boss should be in place by the start of next season, but there's no rush.",
+      "stand": "Chief executive Benedetto Vigna says there is no rush, and that the drivers will not be consulted.",
+      "body": [
+        "Ferrari have had \"lots of approaches\" from people who want to be their next Formula 1 boss. Chief executive Benedetto Vigna, who is in charge for now, told Sky Italy on Wednesday.",
+        "Fred Vasseur resigned on Monday. Vigna said a successor would be in place by the start of the 2027 season and that the team was in \"no rush\".",
+        "He said only he and chairman John Elkann would choose, not the drivers. He added that Ferrari needed leadership, not big names."
+      ],
+      "spoken": [
+        "Ferrari have had \"lots of approaches\" from people who want to be their next Formula 1 boss, according to Benedetto Vigna, who is in charge for now.",
+        "Fred Vasseur resigned on Monday. Vigna said a successor would be in place by the start of the 2027 season.",
+        "He said only he and John Elkann would choose, not the drivers."
+      ],
+      "kept": [
+        [
+          "Ferrari say they have had many approaches for the job",
+          "1 of 1 outlet"
+        ],
+        [
+          "A new boss will be in place by the start of 2027",
+          "1 of 1 outlet"
+        ],
+        [
+          "The drivers will not be involved in the choice",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [
+        [
+          "Christian Horner could get the job",
+          "Media speculation, not confirmed by Ferrari"
+        ]
+      ],
+      "open": [
+        "Who will get the job"
+      ],
+      "primary": [
+        "Ferrari chief executive Benedetto Vigna"
+      ],
+      "m": [
+        70,
+        86,
+        62
+      ],
+      "src": [
+        [
+          "skysports",
+          "https://www.skysports.com/f1/news/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Formula 1",
+        "Ferrari",
+        "Benedetto Vigna",
+        "Fred Vasseur"
+      ]
+    },
+    {
+      "id": "sp-darts-wright-out",
+      "sec": "sport",
+      "sub": "Football",
+      "head": "Peter Wright knocked out as Van Gerwen wins at World Darts",
+      "say": "Peter Wright is out of the World Darts Championship. He lost three-one to Henry Coates on Friday, but Michael van Gerwen went through without losing a set.",
+      "stand": "Wright lost 3-1 to Henry Coates on Friday; Michael van Gerwen won 3-0.",
+      "body": [
+        "Peter Wright is out of the World Darts Championship in the first round. He lost 3-1 to Henry Coates at Alexandra Palace on Friday.",
+        "Michael van Gerwen, the sixth seed, beat Jose Marques 3-0. Fallon Sherrock lost 3-1 to Keane Barry, and Brendan Dolan went out 3-2 to Japan's Ryuta Arihara.",
+        "The second round begins on Sunday. The final is on 3 January, with £1m for the winner."
+      ],
+      "spoken": [
+        "Peter Wright is out of the World Darts Championship in the first round. He lost 3-1 to Henry Coates on Friday.",
+        "Michael van Gerwen beat Jose Marques 3-0. Fallon Sherrock lost 3-1 to Keane Barry.",
+        "The final is on 3 January, with £1m for the winner."
+      ],
+      "kept": [
+        [
+          "Peter Wright lost 3-1 to Henry Coates",
+          "1 of 1 outlet"
+        ],
+        [
+          "Michael van Gerwen beat Jose Marques 3-0",
+          "1 of 1 outlet"
+        ],
+        [
+          "Fallon Sherrock lost 3-1 to Keane Barry",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Match results"
+      ],
+      "m": [
+        72,
+        90,
+        98
+      ],
+      "src": [
+        [
+          "skysports",
+          "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "World Darts Championship",
+        "Peter Wright",
+        "Michael van Gerwen",
+        "Fallon Sherrock",
+        "Darts"
+      ]
+    },
+    {
+      "id": "sp-england-sa-day-two",
+      "sec": "sport",
+      "sub": "Cricket",
+      "head": "England take four early wickets in South Africa",
+      "say": "England took charge of the first Test on Friday morning. They made three hundred and seventy-two in Johannesburg, then cut South Africa to forty-four for four by lunch.",
+      "stand": "South Africa were 44-4 at lunch on day two, replying to England's 372.",
+      "body": [
+        "England made a strong start to the second day of the first Test in Johannesburg on Friday. South Africa were 44-4 at lunch in reply to England's 372.",
+        "Gus Atkinson and Ollie Robinson were among the wicket-takers. Atkinson dismissed Aiden Markram to remove the second of South Africa's openers.",
+        "England will be without Ben McKinney for the series because of a finger injury."
+      ],
+      "spoken": [
+        "England made a strong start to the second day of the first Test in Johannesburg on Friday. South Africa were 44-4 at lunch in reply to England's 372.",
+        "Gus Atkinson and Ollie Robinson were among the wicket-takers.",
+        "England will be without Ben McKinney for the series because of a finger injury."
+      ],
+      "kept": [
+        [
+          "England made 372 in their first innings",
+          "1 of 1 outlet"
+        ],
+        [
+          "South Africa were 44-4 at lunch on Friday",
+          "1 of 1 outlet"
+        ],
+        [
+          "Gus Atkinson and Ollie Robinson took early wickets",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [
+        "Score at the end of Friday: the report seen was from the lunch break"
+      ],
+      "primary": [
+        "Match score"
+      ],
+      "m": [
+        68,
+        84,
+        42
+      ],
+      "src": [
+        [
+          "skysports",
+          "https://www.skysports.com/cricket"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "England cricket",
+        "South Africa cricket",
+        "Gus Atkinson",
+        "Ollie Robinson",
+        "Test cricket"
+      ]
+    },
+    {
+      "id": "sp-adelaide-day-two",
+      "sec": "sport",
+      "sub": "Cricket",
+      "head": "Travis Head steadies Australia after New Zealand make 384",
+      "say": "New Zealand made three hundred and eighty-four in the second Test in Adelaide. Travis Head then steadied Australia, who had reached a hundred and eight for two.",
+      "stand": "Australia were 108-2 in reply on day two of the second Test.",
+      "body": [
+        "New Zealand made 384 in the second Test against Australia. Jacob Duffy and Nathan Smith added late runs.",
+        "Australia had reached 108-2 in reply on Friday, with Travis Head steadying the innings."
+      ],
+      "spoken": [
+        "New Zealand made 384 in the second Test against Australia. Jacob Duffy and Nathan Smith added late runs.",
+        "Australia had reached 108-2 in reply on Friday, with Travis Head steadying the innings."
+      ],
+      "kept": [
+        [
+          "New Zealand made 384",
+          "1 of 1 outlet"
+        ],
+        [
+          "Australia reached 108-2 in reply",
+          "1 of 1 outlet"
+        ],
+        [
+          "Travis Head steadied the innings for Australia",
+          "1 of 1 outlet"
+        ]
+      ],
+      "cut": [],
+      "open": [],
+      "primary": [
+        "Match score"
+      ],
+      "m": [
+        68,
+        84,
+        60
+      ],
+      "src": [
+        [
+          "skysports",
+          "https://www.skysports.com/cricket"
+        ]
+      ],
+      "also": [],
+      "tags": [
+        "Australia cricket",
+        "New Zealand cricket",
+        "Travis Head",
+        "Test cricket"
+      ]
+    }
+  ]
+}
