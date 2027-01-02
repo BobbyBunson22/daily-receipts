@@ -3,7 +3,7 @@ import { outboundUrl } from '../lib/reader/outbound';
 import { useEffect, useRef, useState } from 'react';
 
 import { GRADE_LABELS } from '../lib/grading';
-import { bulletinMinutes, canSpeak } from '../lib/reader/bulletin';
+import { bulletinMinutes, canPlay } from '../lib/reader/bulletin';
 import { liked } from '../lib/reader/personalise';
 import { tagKey } from '../lib/reader/tags';
 import { NAME_MAX, brandFor, cleanName, roundupFor } from '../lib/reader/name';
@@ -181,7 +181,7 @@ export function NewsreaderPicker() {
     let ok = !!bulletin;
     for (const src of clips) if (ok) ok = !!src && (await bulletin!.sample(src));
     setPlaying(null);
-    if (!ok) toast(canSpeak() ? `${choiceName(v)}'s sample isn't ready yet` : "Audio isn't available in this browser");
+    if (!ok) toast(`${choiceName(v)}'s sample isn't ready yet`);
   };
   const options: [VoiceChoice, string][] = [...READER_IDS.map((r): [VoiceChoice, string] => [r, READERS[r].about]), ['both', 'Taking turns']];
   return (
@@ -207,11 +207,9 @@ export function NewsreaderPicker() {
 export function RoundupSheet() {
   const { ed, st, bulletin, player, react, openStory, closeOverlay, toast, setOverlay } = useReader();
   const list = liked(st, ed);
-  const [speak, setSpeak] = useState(true);
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- reads browser-only state after hydration
-  useEffect(() => setSpeak(canSpeak()), []);
   const by = (i: number) => readerFor(st.voice, i, ed);
-  const voiced = list.length > 0 && list.every((s, i) => s.clip || s.voices?.[by(i)]);
+  // recorded clips only: with none yet, there is nothing to play (never the device voice)
+  const playable = canPlay(list, ed, st.voice);
   const someVoiced = list.some((s, i) => s.voices?.[by(i)]);
   if (!list.length)
     return (
@@ -223,13 +221,13 @@ export function RoundupSheet() {
       </Sheet>
     );
   const name = choiceName(st.voice);
-  const voiceLabel = someVoiced ? `read by ${name}, AI ${st.voice === 'both' ? 'voices' : 'voice'}` : ed.voice ? `read by an AI version of ${ed.voice.name}'s voice` : 'read aloud by your device';
-  const status = !player.playing ? `About ${bulletinMinutes(list, ed, st.voice)} min · ${voiceLabel}` : player.paused ? 'Paused' : player.story < 0 ? 'Playing' : `Story ${player.story + 1} of ${player.n}`;
+  const voiceLabel = someVoiced ? `read by ${name}, AI ${st.voice === 'both' ? 'voices' : 'voice'}` : ed.voice ? `read by an AI version of ${ed.voice.name}'s voice` : '';
+  const status = !player.playing ? `About ${bulletinMinutes(list, ed, st.voice)} min${voiceLabel ? ` · ${voiceLabel}` : ''}` : player.paused ? 'Paused' : player.story < 0 ? 'Playing' : `Story ${player.story + 1} of ${player.n}`;
   return (
     <Sheet label="Your roundup">
       <h2 className="sh-title">{roundupFor(st.name)}</h2>
       <p className="stand">The {list.length} {list.length === 1 ? 'story' : 'stories'} you liked today, read in full as your own news bulletin.</p>
-      {speak || voiced ? (
+      {playable ? (
         <div className="player">
           <button className="pill solid" onClick={() => {
             if (!player.playing) track('roundup_play', { n: list.length });
@@ -240,7 +238,7 @@ export function RoundupSheet() {
           <span className="bstat" aria-live="polite">{status}</span>
         </div>
       ) : (
-        <p className="muted">Audio isn&apos;t available in this browser. Try opening the link in Safari or Chrome.</p>
+        <p className="muted">{name} {st.voice === 'both' ? 'are' : 'is'} still recording today&apos;s stories. Your roundup will be ready to play shortly.</p>
       )}
       <div className="rshare-row">
         <ShareRoundupButton list={list} ed={ed} voice={st.voice} name={st.name} toast={toast} />
@@ -267,7 +265,7 @@ export function RoundupSheet() {
       <p className="muted">
         {st.voice === 'both' ? `${name} take turns, story by story, reading each one in full: the headline, then the report.` : `${name} reads each story in full: the headline, then the report.`}{' '}
         {READERS.george.name} and {READERS.emma.name} are AI voices (Kokoro, open source), not real people.
-        {list.some((s, i) => !s.voices?.[by(i)]) ? ' Stories not recorded yet are read by your device\u2019s voice.' : ''}
+        {list.some((s, i) => !s.voices?.[by(i)]) ? ' Stories not recorded yet are left out of the bulletin.' : ''}
       </p>
     </Sheet>
   );
