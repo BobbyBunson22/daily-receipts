@@ -1,8 +1,8 @@
 /**
  * The roundup read aloud as a short bulletin: the jingle, an intro, "First / Next / Finally", each story
- * read in full (headline, then the report), and a sign-off. The reader's chosen newsreader
- * reads wherever their clip is recorded; the device voice reads the rest, and takes over if a
- * clip fails. Never the grade or source counts.
+ * read in full (headline, then the report), and a sign-off. Only recorded newsreader clips are
+ * ever played: a part with no clip, or whose clip fails, is left out. The device's own voice
+ * (speech synthesis) is never used. Never the grade or source counts.
  */
 import { joinMp3 } from './mp3';
 import type { ClientEdition, ClientStory, Reader, VoiceChoice } from './types';
@@ -88,18 +88,9 @@ function duoSegments(list: ClientStory[], ed: ClientEdition): Segment[] {
 export const bulletinMinutes = (list: ClientStory[], ed: ClientEdition, voice: VoiceChoice = 'george') =>
   Math.max(1, Math.round(segments(list, ed, voice).map((x) => x.t).join(' ').split(/\s+/).length / 165));
 
-export const canSpeak = () => typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
-
-function pickVoice(): SpeechSynthesisVoice | null {
-  if (!canSpeak()) return null;
-  const vs = speechSynthesis.getVoices();
-  return (
-    vs.find((v) => /en-GB/i.test(v.lang) && /natural|neural|premium|enhanced|siri/i.test(v.name)) ??
-    vs.find((v) => /en-GB/i.test(v.lang)) ??
-    vs.find((v) => /^en/i.test(v.lang)) ??
-    null
-  );
-}
+/** Can this roundup be played? Only when at least one of its stories has a recorded clip: nothing is ever read by the device voice. */
+export const canPlay = (list: ClientStory[], ed: ClientEdition, voice: VoiceChoice = 'george') =>
+  segments(list, ed, voice).some((x) => x.k >= 0 && !!x.src && x.t === storyScript(list[x.k]));
 
 export interface PlayerState {
   playing: boolean;
@@ -131,7 +122,7 @@ export async function fetchClips(srcs: string[], have: Map<string, Blob>, onProg
         const r = await fetch(src);
         if (r.ok) have.set(src, await r.blob());
       } catch {
-        // not recorded or no signal: played from the network, or by the device voice
+        // not recorded or no signal: played from the network if it can be, otherwise left out
       }
       onProgress?.(++done / srcs.length);
     }
@@ -161,15 +152,7 @@ export class Bulletin {
   private local = new Map<string, string>();
   state: PlayerState = { playing: false, paused: false, story: -1, n: 0, cached: 0 };
 
-  constructor(private onChange: (s: PlayerState, event?: 'done' | 'error') => void) {
-    if (canSpeak()) {
-      try {
-        speechSynthesis.getVoices();
-      } catch {
-        // ignore
-      }
-    }
-  }
+  constructor(private onChange: (s: PlayerState, event?: 'done' | 'error') => void) {}
 
   private set(patch: Partial<PlayerState>, event?: 'done' | 'error') {
     this.state = { ...this.state, ...patch };
@@ -178,9 +161,9 @@ export class Bulletin {
 
   start(list: ClientStory[], ed: ClientEdition, reader: VoiceChoice = 'george') {
     this.stop();
-    if (!list.length) return;
-    // the jingle first; if it can't play, the bulletin simply starts
-    this.segs = playlist(list, ed, reader);
+    if (!list.length || !canPlay(list, ed, reader)) return;
+    // the jingle first; if it can't play, the bulletin simply starts. Recorded parts only: no clip, no sound
+    this.segs = playlist(list, ed, reader).filter((x) => !!x.src);
     this.set({ playing: true, paused: false, story: -1, n: list.length });
     this.speakFrom(0);
     // meanwhile, bring the whole bulletin onto the device
@@ -204,7 +187,6 @@ export class Bulletin {
     if (!this.state.playing) return this.start(list, ed, reader);
     if (!this.state.paused) {
       if (seg?.src && this.audio) this.audio.pause();
-      else if (canSpeak()) speechSynthesis.cancel();
       return this.set({ paused: true });
     }
     this.set({ paused: false });
@@ -234,7 +216,6 @@ export class Bulletin {
   }
 
   stop(done = false) {
-    if (canSpeak()) speechSynthesis.cancel();
     if (this.audio) {
       this.audio.onended = this.audio.onerror = null;
       this.audio.pause();
@@ -247,7 +228,6 @@ export class Bulletin {
 
   private speakFrom(i: number) {
     this.i = i;
-    if (canSpeak()) speechSynthesis.cancel();
     if (this.audio) {
       this.audio.onended = this.audio.onerror = null;
       this.audio.pause();
@@ -266,32 +246,16 @@ export class Bulletin {
       this.preload.src = upcoming;
     }
     if (seg.src && this.audio) {
-      const fallback = () => {
-        if (this.i !== i || !seg.src || this.state.paused) return;
-        seg.src = null; // clip failed: read it with the device voice
-        this.speakFrom(i);
+      // a clip that fails is skipped: it is never read by the device voice instead
+      const skip = () => {
+        if (this.i === i && !this.state.paused) next();
       };
       this.audio.onended = next;
-      this.audio.onerror = fallback;
+      this.audio.onerror = skip;
       this.audio.src = this.addr(seg.src);
-      this.audio.play().catch(fallback);
+      this.audio.play().catch(skip);
       return;
     }
-    if (!canSpeak() || !seg.t) return next();
-    const u = new SpeechSynthesisUtterance(seg.t);
-    const v = pickVoice();
-    if (v) {
-      u.voice = v;
-      u.lang = v.lang;
-    } else u.lang = 'en-GB';
-    u.rate = 1.03;
-    u.onend = next;
-    u.onerror = (e) => {
-      if (e.error !== 'interrupted' && e.error !== 'canceled' && this.i === i) {
-        this.stop();
-        this.set({}, 'error');
-      }
-    };
-    speechSynthesis.speak(u);
+    next();
   }
 }

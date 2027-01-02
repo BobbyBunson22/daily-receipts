@@ -138,7 +138,8 @@ for (const [w, h, touch] of [[360, 640, true], [390, 844, true], [1280, 800, fal
   await p.getByRole('button', { name: /^Roundup · / }).click();
   await p.waitForSelector('.sheet .sh-title');
   check((await p.$$('.rlist li')).length >= 1, `${tag} roundup lists liked stories`);
-  check(!!(await p.$('text=Play bulletin')), `${tag} roundup has a play button`);
+  // recorded clips only: a play button when the newsreaders have recorded, otherwise a note that they are still recording (never the device voice)
+  check(!!(await p.$('text=Play bulletin')) || !!(await p.$('text=still recording')), `${tag} roundup has a play button, or says the recording isn't ready`);
   check(await p.getByRole('radio', { name: /Both/ }).getAttribute('aria-checked') === 'true', `${tag} both newsreaders, taking turns, by default`);
   await p.getByRole('radio', { name: /Emma/ }).click();
   check(await p.getByRole('radio', { name: /Emma/ }).getAttribute('aria-checked') === 'true', `${tag} newsreader can be switched to Emma`);
@@ -148,7 +149,7 @@ for (const [w, h, touch] of [[360, 640, true], [390, 844, true], [1280, 800, fal
   await p.screenshot({ path: `${OUT}/roundup-${tag}.png` });
   await p.getByRole('radio', { name: /Both/ }).click();
   check(await p.getByRole('radio', { name: /Both/ }).getAttribute('aria-checked') === 'true', `${tag} both newsreaders can take turns`);
-  check(/George and Emma/.test(await p.textContent('.bstat')) || /device/.test(await p.textContent('.bstat')), `${tag} roundup says who reads it`);
+  check(/George and Emma/.test(await p.textContent('.sheet')) && !/your device.s voice|read aloud by your device/.test(await p.textContent('.sheet')), `${tag} roundup says who reads it, and never the device voice`);
   await p.getByRole('radio', { name: /George/ }).click();
   await p.getByRole('button', { name: 'Close' }).click();
 

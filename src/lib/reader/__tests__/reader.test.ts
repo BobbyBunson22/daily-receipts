@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import type { Edition } from '../../../types/edition';
 import { gradeStory } from '../../grading';
 import { prepareEdition } from '../../prepareEdition';
-import { JINGLE, bulletinMinutes, fetchClips, playlist, segments, spoken, storyScript, VOICE_FIXED } from '../bulletin';
+import { JINGLE, bulletinMinutes, canPlay, fetchClips, playlist, segments, spoken, storyScript, VOICE_FIXED } from '../bulletin';
 import { READER_BY_VOICE } from '../voices';
 import edition2026_10_20 from '../../../../data/edition-2026-10-20.json';
 import { DECK_SIZES, MUTED, dealWeight, deckList, extraCount, todays, liked, sectionLists, storyScore, tagAffinity, visible } from '../personalise';
@@ -272,18 +272,21 @@ describe('roundup bulletin', () => {
       for (const p of s.body) expect(script).toContain(spoken(p));
       expect(script).not.toContain(`Grade ${s.grade}`);
     }
-    // with nothing recorded, the device voice reads it all
+    // with nothing recorded there is nothing to play: the device voice is never used
     expect(segs.every((x) => !x.src)).toBe(true);
+    expect(canPlay(list, ed, 'george')).toBe(false);
   });
 
-  it('uses the chosen newsreader\'s clips, their own fixed lines, and the device voice for gaps', () => {
+  it('uses the chosen newsreader\'s clips and their own fixed lines, and leaves gaps silent', () => {
     const [a, b] = ed.stories;
     const list = [{ ...a, voices: { george: 'g-a.mp3', emma: 'e-a.mp3' } }, { ...b, voices: { george: 'g-b.mp3' } }];
     const emma = segments(list, voiced, 'emma');
     expect(emma[0].src).toBe('https://x/voice/kokoro/emma/parts/v5/intro.mp3');
     expect(emma.filter((x) => x.k === 0).map((x) => x.src)).toEqual(['https://x/voice/kokoro/emma/parts/v5/first.mp3', 'e-a.mp3']);
-    // Emma hasn't recorded story b: the device reads its join and the story
+    // Emma hasn't recorded story b: its join and the story have no clip, so they are left out (never the device voice)
     expect(emma.filter((x) => x.k === 1).map((x) => x.src)).toEqual([null, null]);
+    expect(canPlay(list, voiced, 'emma')).toBe(true);
+    expect(canPlay([list[1]], voiced, 'emma')).toBe(false);
     const george = segments(list, voiced, 'george');
     expect(george.filter((x) => x.k >= 0).map((x) => x.src)).toEqual([
       'https://x/voice/kokoro/george/parts/v5/first.mp3', 'g-a.mp3', 'https://x/voice/kokoro/george/parts/v5/finally.mp3', 'g-b.mp3',
@@ -317,7 +320,7 @@ describe('roundup bulletin', () => {
     expect(said.slice(-2)).toEqual(["And that's the news, with the receipts.", 'Thanks for listening. See you tomorrow.']);
     expect(segs[segs.length - 2].src).toContain('/emma/');
     expect(segs[segs.length - 1].src).toContain('/george/');
-    // nothing recorded: the device reads every line
+    // nothing recorded: no line has a clip, so nothing plays
     expect(segments(ed.stories.slice(0, 2), duo, 'both').every((x) => !x.src)).toBe(true);
     expect(S.normalise({ voice: 'both' }, ed).voice).toBe('both');
   });

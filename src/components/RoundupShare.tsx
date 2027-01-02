@@ -6,7 +6,7 @@
  */
 import { useEffect, useRef, useState } from 'react';
 
-import { Bulletin, type PlayerState, bulletinFile, bulletinMinutes, canSpeak } from '../lib/reader/bulletin';
+import { Bulletin, type PlayerState, bulletinFile, bulletinMinutes, canPlay } from '../lib/reader/bulletin';
 import { brandFor, possessive, roundupFor } from '../lib/reader/name';
 import { storyPath } from '../lib/reader/share';
 import { setTrackingEdition, track } from '../lib/reader/track';
@@ -101,7 +101,6 @@ export function SharedRoundupPage({ code, ed, stories, voice, name }: {
   const [player, setPlayer] = useState<PlayerState>({ playing: false, paused: false, story: -1, n: 0, cached: 0 });
   const [msg, setMsg] = useState('');
   const [bulletin, setBulletin] = useState<Bulletin | null>(null);
-  const [speak, setSpeak] = useState(true);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const toast = (m: string) => {
     setMsg(m);
@@ -117,7 +116,6 @@ export function SharedRoundupPage({ code, ed, stories, voice, name }: {
     });
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the player exists only in the browser
     setBulletin(b);
-    setSpeak(canSpeak() || stories.some((s) => s.voices && Object.keys(s.voices).length));
     return () => b.stop();
   }, [code, ed.id, stories]);
 
@@ -125,6 +123,8 @@ export function SharedRoundupPage({ code, ed, stories, voice, name }: {
   const status = !player.playing
     ? `About ${bulletinMinutes(stories, ed, voice)} min · read by ${choiceName(voice)}, AI ${voice === 'both' ? 'voices' : 'voice'}`
     : player.paused ? 'Paused' : player.story < 0 ? 'Playing' : `Story ${player.story + 1} of ${player.n}`;
+  // recorded clips only: nothing is ever read by the device voice
+  const speak = canPlay(stories, ed, voice);
   const offline = player.playing && (player.cached ?? 0) >= 1;
 
   return (
@@ -149,7 +149,7 @@ export function SharedRoundupPage({ code, ed, stories, voice, name }: {
               <span className="bstat" aria-live="polite">{status}{offline ? ' · On your phone: plays without signal' : ''}</span>
             </div>
           ) : (
-            <p className="muted">Audio isn&apos;t available in this browser. Try Safari or Chrome.</p>
+            <p className="muted">This roundup&apos;s recording isn&apos;t ready yet. Try again shortly.</p>
           )}
           <ol className="rlist">
             {stories.map((s, i) => (

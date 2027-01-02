@@ -33,7 +33,7 @@ Each of these is working in `prototype/index.html`.
 
 **Roundup and audio**
 - Liked stories form a roundup. "Play bulletin" reads it as a short news bulletin: a fixed intro, "First / Next / Finally", each story's spoken line (no headline repeated, no grades or source counts), and a fixed sign-off.
-- Recorded clips are used where they exist (top 5 stories a day); the device voice reads the rest. A broken clip falls back to the device voice.
+- Recorded clips are used where they exist (top 5 stories a day); stories without a clip are left out of the bulletin. The device's own voice is never used (decided 2 January 2027): a broken clip is skipped, and with no clips yet the roundup can't be played.
 
 **Saved for later**
 - Swipe up or tap the bookmark. Saved stories are archived with a full copy of their receipts, so they stay readable after the edition changes, grouped by day. Currently stored per device only.
